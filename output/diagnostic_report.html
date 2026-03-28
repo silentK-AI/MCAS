@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MME 诊断报告</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827cc;
+      --line: #334155;
+      --text: #e2e8f0;
+      --sub: #94a3b8;
+      --accent: #22d3ee;
+      --accent2: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: "LXGW WenKai", "PingFang SC", sans-serif;
+      background: radial-gradient(circle at 20% 20%, #1e293b 0%, #0f172a 35%, #020617 100%);
+      min-height: 100vh;
+      padding: 28px;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; display: grid; gap: 18px; }
+    .hero {
+      border: 1px solid var(--line);
+      background: linear-gradient(120deg, #111827cc 0%, #0b1120cc 100%);
+      border-radius: 18px;
+      padding: 24px;
+    }
+    .title { font-size: 28px; margin: 0 0 6px; letter-spacing: 1px; }
+    .score { font-size: 52px; color: var(--accent); font-weight: 700; margin: 10px 0; }
+    .sub { color: var(--sub); }
+    .grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px; }
+    .card {
+      border: 1px solid var(--line);
+      background: var(--card);
+      border-radius: 16px;
+      padding: 16px;
+      backdrop-filter: blur(6px);
+    }
+    #radar { width: 100%; height: 420px; }
+    h3 { margin: 0 0 12px; color: var(--accent2); }
+    ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+    li { display: flex; justify-content: space-between; border-bottom: 1px dashed #334155; padding-bottom: 8px; }
+    .footer { color: var(--sub); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1 class="title">中学数学精准诊断报告</h1>
+      <div class="score">100.7 / 120</div>
+      <p class="sub">加权原始分 \(theta_{raw}\)：0.706522</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>能力雷达图</h3>
+        <div id="radar"></div>
+      </div>
+      <div class="card">
+        <h3>错因分析（高频）</h3>
+        <ul><li><span>E2: 分母有理化或零次幂计算错误</span><b>1 次</b></li><li><span>E1: 不识别π是常数</span><b>1 次</b></li><li><span>E1: 忽略k<0和b<0对象限的限制</span><b>1 次</b></li><li><span>E1: 平移变换混淆，误用了括号形式</span><b>1 次</b></li><li><span>E1: 记错k的几何意义公式（应为1/2|k|=S）</span><b>1 次</b></li><li><span>E1: 混淆内心与外心的位置特征（内心恒在内部）</span><b>1 次</b></li><li><span>E1: 班级规模调查通常适用普查而非抽样</span><b>1 次</b></li><li><span>E1: 知识断层：忽视方差单位是原数据单位的平方</span><b>1 次</b></li><li><span>E5: 逻辑过度推导：方差仅反映稳定性，无法直接预测潜力</span><b>1 次</b></li><li><span>E1: 怀疑统计学的科学性，未能理解随机现象中的确定性规律</span><b>1 次</b></li></ul>
+      </div>
+    </section>
+
+    <p class="footer">说明：雷达图为各能力标签加权得分率（%）；错因为选错项触发的诊断逻辑统计。</p>
+  </div>
+
+  <script>
+    const chart = echarts.init(document.getElementById('radar'));
+    chart.setOption({
+      backgroundColor: 'transparent',
+      tooltip: {},
+      radar: {
+        indicator: [{"name": "A1", "max": 100}, {"name": "A2", "max": 100}, {"name": "A3", "max": 100}, {"name": "A4", "max": 100}, {"name": "A5", "max": 100}, {"name": "A6", "max": 100}, {"name": "C2", "max": 100}, {"name": "C3", "max": 100}, {"name": "C4", "max": 100}, {"name": "C5", "max": 100}, {"name": "F1", "max": 100}, {"name": "F2", "max": 100}, {"name": "F3", "max": 100}, {"name": "F4", "max": 100}, {"name": "F5", "max": 100}, {"name": "F6", "max": 100}, {"name": "G1", "max": 100}, {"name": "G2", "max": 100}, {"name": "G3", "max": 100}, {"name": "G4", "max": 100}, {"name": "G5", "max": 100}, {"name": "G6", "max": 100}, {"name": "G7", "max": 100}, {"name": "S1", "max": 100}, {"name": "S2", "max": 100}, {"name": "S3", "max": 100}, {"name": "S4", "max": 100}],
+        splitNumber: 5,
+        axisName: { color: '#cbd5e1' },
+        splitLine: { lineStyle: { color: 'rgba(148,163,184,.35)' } },
+        splitArea: { areaStyle: { color: ['rgba(30,41,59,.2)','rgba(30,41,59,.35)'] } },
+        axisLine: { lineStyle: { color: 'rgba(56,189,248,.35)' } }
+      },
+      series: [{
+        type: 'radar',
+        data: [{
+          value: [64.1, 62.5, 80.0, 63.89, 72.83, 93.94, 69.85, 74.55, 83.33, 79.17, 54.17, 55.56, 46.67, 80.95, 100.0, 72.22, 50.0, 55.21, 83.33, 60.0, 64.29, 33.33, 100.0, 57.29, 68.75, 69.23, 73.61],
+          name: '能力画像',
+          areaStyle: { color: 'rgba(34,211,238,.28)' },
+          lineStyle: { color: '#22d3ee', width: 2 },
+          itemStyle: { color: '#f59e0b' }
+        }]
+      }]
+    });
+    window.addEventListener('resize', () => chart.resize());
+  </script>
+</body>
+</html>

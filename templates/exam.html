@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MME 数学诊断测评</title>
+
+  <!-- KaTeX -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"
+    onload="renderMath()"></script>
+
+  <style>
+    /* ── tokens ─────────────────────────────── */
+    :root {
+      --bg:      #07101f;
+      --card:    #0f1a30e6;
+      --line:    #1f3050;
+      --text:    #dce9ff;
+      --sub:     #7a96c8;
+      --c1:      #00cfff;   /* teal accent */
+      --c2:      #ffba44;   /* amber */
+      --c3:      #63f9a0;   /* mint */
+      --opt-bg:  #081426;
+      --opt-bdr: #1e3156;
+      --radius:  12px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; }
+
+    /* ── base ───────────────────────────────── */
+    body {
+      color: var(--text);
+      font-family: "LXGW WenKai", "Hiragino Sans GB", "PingFang SC", sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      background:
+        radial-gradient(ellipse 1400px 600px at -5% -10%, #132244 0%, transparent 55%),
+        radial-gradient(ellipse 900px  400px at 105% 0%,  #0e2840 0%, transparent 55%),
+        var(--bg);
+      min-height: 100vh;
+      padding: 0 0 60px;
+    }
+
+    /* ── layout ─────────────────────────────── */
+    .wrap    { max-width: 1000px; margin: 0 auto; padding: 24px 20px; }
+
+    /* ── hero ───────────────────────────────── */
+    .hero {
+      border: 1px solid var(--line);
+      background: linear-gradient(135deg, #101f3b, #08111f);
+      border-radius: 18px;
+      padding: 22px 26px;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(600px 200px at 80% 50%, #00cfff08, transparent);
+      pointer-events: none;
+    }
+    .hero h1  { font-size: 26px; letter-spacing: .6px; color: #fff; }
+    .hero .sub { color: var(--sub); margin-top: 6px; font-size: 14px; }
+    .hero .badge {
+      display: inline-block; margin-top: 10px;
+      border: 1px solid #00cfff55;
+      border-radius: 999px; padding: 3px 12px;
+      font-size: 13px; color: var(--c2);
+      background: #00cfff0d;
+    }
+
+    /* ── module block ───────────────────────── */
+    .module {
+      border: 1px solid var(--line);
+      background: var(--card);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 18px;
+      backdrop-filter: blur(6px);
+    }
+    .module-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--c1);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .module-title::before {
+      content: '';
+      width: 4px; height: 18px;
+      background: var(--c1);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    /* ── question card ──────────────────────── */
+    .q {
+      border: 1px solid #1b2e4e;
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin: 10px 0;
+      background: #080f1de0;
+      transition: border-color .2s;
+      animation: rise .3s ease both;
+    }
+    .q:hover { border-color: #00cfff33; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(5px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .qid {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--c3);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    /* stem: allow inline math to wrap properly */
+    .stem {
+      color: var(--text);
+      line-height: 1.8;
+      margin-bottom: 12px;
+      word-break: break-word;
+      overflow-wrap: break-word;
+    }
+    /* KaTeX display math should not overflow */
+    .stem .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
+
+    /* ── options grid ───────────────────────── */
+    .opts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (max-width: 600px) { .opts { grid-template-columns: 1fr; } }
+
+    label {
+      display: flex;
+      gap: 9px;
+      align-items: flex-start;
+      border: 1px solid var(--opt-bdr);
+      border-radius: 10px;
+      padding: 9px 11px;
+      background: var(--opt-bg);
+      cursor: pointer;
+      transition: border-color .18s, background .18s, transform .12s;
+      word-break: break-word;
+      overflow-wrap: break-word;
+    }
+    label:hover {
+      border-color: #00cfff66;
+      background: #0a1a30;
+      transform: translateY(-1px);
+    }
+    /* checked highlight via JS class */
+    label.checked {
+      border-color: var(--c1);
+      background: #00cfff0d;
+    }
+
+    input[type="checkbox"] {
+      flex-shrink: 0;
+      margin-top: 4px;
+      accent-color: var(--c1);
+      width: 15px; height: 15px;
+      cursor: pointer;
+    }
+
+    .opt-letter {
+      flex-shrink: 0;
+      font-weight: 700;
+      color: var(--c2);
+      min-width: 18px;
+    }
+    .opt-text {
+      flex: 1;
+      line-height: 1.75;
+    }
+    /* KaTeX inside option labels */
+    .opt-text .katex { font-size: 1em; }
+
+    /* ── sticky submit ──────────────────────── */
+    .submit-wrap {
+      position: sticky;
+      bottom: 16px;
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 8px;
+      pointer-events: none;
+    }
+    .submit-wrap button {
+      pointer-events: all;
+      border: none;
+      border-radius: 999px;
+      padding: 13px 28px;
+      background: linear-gradient(120deg, var(--c1), #4db8ff);
+      color: #04111f;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      box-shadow: 0 8px 28px #00cfff4a;
+      transition: transform .15s, box-shadow .15s;
+    }
+    .submit-wrap button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 36px #00cfff65;
+    }
+
+    /* progress bar */
+    #progress-bar {
+      position: fixed; top: 0; left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--c1), var(--c3));
+      width: 0%;
+      transition: width .25s;
+      z-index: 999;
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="wrap">
+    <header class="hero">
+      <h1>中学数学精准诊断测评</h1>
+      <p class="sub">共 {{ question_count }} 题 &nbsp;·&nbsp; 不定项选择（可选多项）</p>
+      <span class="badge">完成作答后点击「提交并生成诊断报告」</span>
+    </header>
+
+    <form method="post" action="/submit" id="exam-form">
+      {% for module, questions in grouped_questions.items() %}
+      <section class="module">
+        <div class="module-title">模块 {{ module }}</div>
+        {% for q in questions %}
+        <article class="q">
+          <div class="qid">{{ q.id }}</div>
+          <div class="stem math-text">{{ q.stem }}</div>
+          <div class="opts">
+            {% if q.options %}
+              {% for opt, txt in q.options.items() %}
+              <label>
+                <input type="checkbox" name="{{ q.id }}" value="{{ opt }}" />
+                <span class="opt-letter">{{ opt }}.</span>
+                <span class="opt-text math-text">{{ txt }}</span>
+              </label>
+              {% endfor %}
+            {% else %}
+              {% for opt in ['A','B','C','D'] %}
+              <label>
+                <input type="checkbox" name="{{ q.id }}" value="{{ opt }}" />
+                <span class="opt-letter">{{ opt }}.</span>
+                <span class="opt-text">（选项待录入）</span>
+              </label>
+              {% endfor %}
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </section>
+      {% endfor %}
+
+      <div class="submit-wrap">
+        <button type="submit">提交并生成诊断报告</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    // ── KaTeX auto-render ──────────────────────────────────
+    function renderMath() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$',  right: '$$',  display: true  },
+          { left: '$',   right: '$',   display: false },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '\\[', right: '\\]', display: true  }
+        ],
+        throwOnError: false
+      });
+    }
+
+    // ── checked highlight ──────────────────────────────────
+    document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      cb.addEventListener('change', () => {
+        cb.closest('label').classList.toggle('checked', cb.checked);
+        updateProgress();
+      });
+    });
+
+    // ── progress bar ───────────────────────────────────────
+    const totalQ = {{ question_count }};
+    const bar = document.getElementById('progress-bar');
+    function updateProgress() {
+      const answered = new Set(
+        [...document.querySelectorAll('input[type="checkbox"]:checked')]
+          .map(cb => cb.name)
+      ).size;
+      bar.style.width = (answered / totalQ * 100) + '%';
+    }
+  </script>
+</body>
+</html>

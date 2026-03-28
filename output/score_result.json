@@ -1,0 +1,1249 @@
+{
+  "theta_raw": 0.706522,
+  "score_120": 100.7,
+  "details": [
+    {
+      "id": "A01",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 1.0
+    },
+    {
+      "id": "A02",
+      "correct": [
+        "B",
+        "C"
+      ],
+      "selected": [
+        "B",
+        "C"
+      ],
+      "partial": 1.0,
+      "difficulty": 1.0
+    },
+    {
+      "id": "A03",
+      "correct": [
+        "B",
+        "C"
+      ],
+      "selected": [
+        "B"
+      ],
+      "partial": 0.5,
+      "difficulty": 2.0
+    },
+    {
+      "id": "A04",
+      "correct": [
+        "A",
+        "C"
+      ],
+      "selected": [
+        "C"
+      ],
+      "partial": 0.5,
+      "difficulty": 2.0
+    },
+    {
+      "id": "A05",
+      "correct": [
+        "A",
+        "D"
+      ],
+      "selected": [
+        "A"
+      ],
+      "partial": 0.5,
+      "difficulty": 2.0
+    },
+    {
+      "id": "A06",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 1.0
+    },
+    {
+      "id": "A07",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [],
+      "partial": 0.0,
+      "difficulty": 2.0
+    },
+    {
+      "id": "A08",
+      "correct": [
+        "A",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "C"
+      ],
+      "partial": 1.0,
+      "difficulty": 2.0
+    },
+    {
+      "id": "A09",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 1.0
+    },
+    {
+      "id": "A10",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 3.0
+    },
+    {
+      "id": "A11",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 3.0
+    },
+    {
+      "id": "A12",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 3.0
+    },
+    {
+      "id": "A13",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B"
+      ],
+      "partial": 0.6667,
+      "difficulty": 4.0
+    },
+    {
+      "id": "A14",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 0.3333,
+      "difficulty": 4.0
+    },
+    {
+      "id": "A15",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 5.0
+    },
+    {
+      "id": "E01",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "C",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 1.0
+    },
+    {
+      "id": "E02",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 1.0
+    },
+    {
+      "id": "E03",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "E04",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C"
+      ],
+      "partial": 1.0,
+      "difficulty": 2.0
+    },
+    {
+      "id": "E05",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "E06",
+      "correct": [
+        "B",
+        "C"
+      ],
+      "selected": [
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 0.5,
+      "difficulty": 1.0
+    },
+    {
+      "id": "E07",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C"
+      ],
+      "partial": 1.0,
+      "difficulty": 2.0
+    },
+    {
+      "id": "E08",
+      "correct": [
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "E09",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A"
+      ],
+      "partial": 0.3333,
+      "difficulty": 2.0
+    },
+    {
+      "id": "E10",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "C"
+      ],
+      "partial": 0.3333,
+      "difficulty": 3.0
+    },
+    {
+      "id": "E11",
+      "correct": [
+        "B",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 3.0
+    },
+    {
+      "id": "E12",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A"
+      ],
+      "partial": 0.25,
+      "difficulty": 3.0
+    },
+    {
+      "id": "E13",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 4.0
+    },
+    {
+      "id": "E14",
+      "correct": [
+        "B",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 4.0
+    },
+    {
+      "id": "E15",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 5.0
+    },
+    {
+      "id": "F01",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B"
+      ],
+      "partial": 0.6667,
+      "difficulty": 1.0
+    },
+    {
+      "id": "F02",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "C"
+      ],
+      "partial": 0.5,
+      "difficulty": 1.0
+    },
+    {
+      "id": "F03",
+      "correct": [
+        "A",
+        "B"
+      ],
+      "selected": [
+        "A",
+        "B"
+      ],
+      "partial": 1.0,
+      "difficulty": 1.0
+    },
+    {
+      "id": "F04",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 0.3333,
+      "difficulty": 2.0
+    },
+    {
+      "id": "F05",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "C"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "F06",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C"
+      ],
+      "partial": 1.0,
+      "difficulty": 2.0
+    },
+    {
+      "id": "F07",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "C"
+      ],
+      "partial": 0.5,
+      "difficulty": 2.0
+    },
+    {
+      "id": "F08",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 0.3333,
+      "difficulty": 2.0
+    },
+    {
+      "id": "F09",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "F10",
+      "correct": [
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 3.0
+    },
+    {
+      "id": "F11",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 3.0
+    },
+    {
+      "id": "F12",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "D"
+      ],
+      "partial": 0.0,
+      "difficulty": 3.0
+    },
+    {
+      "id": "F13",
+      "correct": [
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 4.0
+    },
+    {
+      "id": "F14",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 4.0
+    },
+    {
+      "id": "F15",
+      "correct": [
+        "A",
+        "C"
+      ],
+      "selected": [
+        "C"
+      ],
+      "partial": 0.5,
+      "difficulty": 5.0
+    },
+    {
+      "id": "G01",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C"
+      ],
+      "partial": 0.75,
+      "difficulty": 1.0
+    },
+    {
+      "id": "G02",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "C",
+        "D"
+      ],
+      "partial": 0.5,
+      "difficulty": 1.0
+    },
+    {
+      "id": "G03",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "G04",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 2.0
+    },
+    {
+      "id": "G05",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C"
+      ],
+      "partial": 1.0,
+      "difficulty": 2.0
+    },
+    {
+      "id": "G06",
+      "correct": [
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "C"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "G07",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "D"
+      ],
+      "partial": 0.5,
+      "difficulty": 2.0
+    },
+    {
+      "id": "G08",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "B"
+      ],
+      "partial": 0.3333,
+      "difficulty": 1.0
+    },
+    {
+      "id": "G09",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "G10",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "D"
+      ],
+      "partial": 0.3333,
+      "difficulty": 3.0
+    },
+    {
+      "id": "G11",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C"
+      ],
+      "partial": 1.0,
+      "difficulty": 3.0
+    },
+    {
+      "id": "G12",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 3.0
+    },
+    {
+      "id": "G13",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 4.0
+    },
+    {
+      "id": "G14",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "D"
+      ],
+      "partial": 0.75,
+      "difficulty": 4.0
+    },
+    {
+      "id": "G15",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "D"
+      ],
+      "partial": 0.3333,
+      "difficulty": 5.0
+    },
+    {
+      "id": "S01",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "C",
+        "D"
+      ],
+      "partial": 0.75,
+      "difficulty": 1.0
+    },
+    {
+      "id": "S02",
+      "correct": [
+        "A",
+        "B"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "D"
+      ],
+      "partial": 0.5,
+      "difficulty": 1.0
+    },
+    {
+      "id": "S03",
+      "correct": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selected": [
+        "A"
+      ],
+      "partial": 0.3333,
+      "difficulty": 2.0
+    },
+    {
+      "id": "S04",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "S05",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "D"
+      ],
+      "partial": 0.75,
+      "difficulty": 1.0
+    },
+    {
+      "id": "S06",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "B",
+        "C"
+      ],
+      "partial": 0.6667,
+      "difficulty": 2.0
+    },
+    {
+      "id": "S07",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 0.75,
+      "difficulty": 2.0
+    },
+    {
+      "id": "S08",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "C"
+      ],
+      "partial": 0.25,
+      "difficulty": 2.0
+    },
+    {
+      "id": "S09",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "C"
+      ],
+      "partial": 0.5,
+      "difficulty": 2.0
+    },
+    {
+      "id": "S10",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 3.0
+    },
+    {
+      "id": "S11",
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 3.0
+    },
+    {
+      "id": "S12",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "C"
+      ],
+      "partial": 0.5,
+      "difficulty": 3.0
+    },
+    {
+      "id": "S13",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 4.0
+    },
+    {
+      "id": "S14",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 1.0,
+      "difficulty": 4.0
+    },
+    {
+      "id": "S15",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "selected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "partial": 0.6667,
+      "difficulty": 5.0
+    }
+  ],
+  "radar": [
+    {
+      "tag": "A1",
+      "value": 64.1
+    },
+    {
+      "tag": "A2",
+      "value": 62.5
+    },
+    {
+      "tag": "A3",
+      "value": 80.0
+    },
+    {
+      "tag": "A4",
+      "value": 63.89
+    },
+    {
+      "tag": "A5",
+      "value": 72.83
+    },
+    {
+      "tag": "A6",
+      "value": 93.94
+    },
+    {
+      "tag": "C2",
+      "value": 69.85
+    },
+    {
+      "tag": "C3",
+      "value": 74.55
+    },
+    {
+      "tag": "C4",
+      "value": 83.33
+    },
+    {
+      "tag": "C5",
+      "value": 79.17
+    },
+    {
+      "tag": "F1",
+      "value": 54.17
+    },
+    {
+      "tag": "F2",
+      "value": 55.56
+    },
+    {
+      "tag": "F3",
+      "value": 46.67
+    },
+    {
+      "tag": "F4",
+      "value": 80.95
+    },
+    {
+      "tag": "F5",
+      "value": 100.0
+    },
+    {
+      "tag": "F6",
+      "value": 72.22
+    },
+    {
+      "tag": "G1",
+      "value": 50.0
+    },
+    {
+      "tag": "G2",
+      "value": 55.21
+    },
+    {
+      "tag": "G3",
+      "value": 83.33
+    },
+    {
+      "tag": "G4",
+      "value": 60.0
+    },
+    {
+      "tag": "G5",
+      "value": 64.29
+    },
+    {
+      "tag": "G6",
+      "value": 33.33
+    },
+    {
+      "tag": "G7",
+      "value": 100.0
+    },
+    {
+      "tag": "S1",
+      "value": 57.29
+    },
+    {
+      "tag": "S2",
+      "value": 68.75
+    },
+    {
+      "tag": "S3",
+      "value": 69.23
+    },
+    {
+      "tag": "S4",
+      "value": 73.61
+    }
+  ],
+  "error_causes": [
+    {
+      "cause": "E2: 分母有理化或零次幂计算错误",
+      "count": 1
+    },
+    {
+      "cause": "E1: 不识别π是常数",
+      "count": 1
+    },
+    {
+      "cause": "E1: 忽略k<0和b<0对象限的限制",
+      "count": 1
+    },
+    {
+      "cause": "E1: 平移变换混淆，误用了括号形式",
+      "count": 1
+    },
+    {
+      "cause": "E1: 记错k的几何意义公式（应为1/2|k|=S）",
+      "count": 1
+    },
+    {
+      "cause": "E1: 混淆内心与外心的位置特征（内心恒在内部）",
+      "count": 1
+    },
+    {
+      "cause": "E1: 班级规模调查通常适用普查而非抽样",
+      "count": 1
+    },
+    {
+      "cause": "E1: 知识断层：忽视方差单位是原数据单位的平方",
+      "count": 1
+    },
+    {
+      "cause": "E5: 逻辑过度推导：方差仅反映稳定性，无法直接预测潜力",
+      "count": 1
+    },
+    {
+      "cause": "E1: 怀疑统计学的科学性，未能理解随机现象中的确定性规律",
+      "count": 1
+    }
+  ]
+}
