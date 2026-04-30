@@ -1,6 +1,11 @@
 .venv/
+.vendor/
 __pycache__/
 *.pyc
 *.pyo
+.DS_Store
 server.log
 output/history.json
+output/mme.sqlite3
+preview.html
+test_adaptive_simulation.py

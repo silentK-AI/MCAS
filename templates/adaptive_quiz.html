@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>MME 自适应测评</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css"/>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"
+    onload="initKatex()"></script>
+  <style>
+    :root{--bg:#07101f;--card:#0f1a30e6;--line:#1f3050;--text:#dce9ff;--sub:#7a96c8;--c1:#00cfff;--c2:#ffba44;--c3:#63f9a0;--danger:#ff6b6b}
+    *,*::before,*::after{box-sizing:border-box;margin:0}
+    body{color:var(--text);font-family:"LXGW WenKai","PingFang SC",sans-serif;font-size:15px;line-height:1.75;background:radial-gradient(ellipse 1400px 600px at -5% -10%,#132244 0%,transparent 55%),radial-gradient(ellipse 900px 400px at 105% 0%,#0e2840 0%,transparent 55%),var(--bg);min-height:100vh}
+    .shell{max-width:780px;margin:0 auto;padding:24px 18px 120px}
+    .topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .logo{font-size:17px;font-weight:700;color:var(--c1);letter-spacing:.5px}
+    .mode-badge{font-size:11px;color:var(--c2);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+    .prog-wrap{margin-bottom:20px}
+    .prog-meta{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-bottom:6px}
+    .prog-bar{height:5px;background:#1a2d4a;border-radius:3px;overflow:hidden}
+    .prog-fill{height:100%;background:linear-gradient(90deg,var(--c1),var(--c3));transition:width .4s}
+    .stats{display:flex;gap:16px;margin-bottom:14px;font-size:12px;color:var(--sub)}
+    .stat-item{display:flex;gap:4px}
+    .stat-val{color:var(--c1);font-weight:700}
+    .card{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:20px 22px;backdrop-filter:blur(6px);animation:rise .3s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    .qid{font-size:12px;font-weight:700;color:var(--c3);letter-spacing:1px;margin-bottom:10px}
+    .stem{line-height:1.85;margin-bottom:14px;word-break:break-word}
+    .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+    @media(max-width:520px){.opts{grid-template-columns:1fr}}
+    label{display:flex;gap:9px;align-items:flex-start;border:1px solid #1e3156;border-radius:10px;padding:10px 12px;background:#081426;cursor:pointer;transition:border-color .18s,background .18s,transform .12s;word-break:break-word}
+    label:hover{border-color:#00cfff55;background:#0a1a30;transform:translateY(-1px)}
+    label.sel{border-color:var(--c1);background:#00cfff0e}
+    input[type=checkbox]{flex-shrink:0;margin-top:4px;accent-color:var(--c1);width:15px;height:15px}
+    .opt-l{flex-shrink:0;font-weight:700;color:var(--c2);min-width:18px}
+    .opt-t{flex:1;line-height:1.75}
+    .nav{position:fixed;bottom:0;left:0;right:0;background:#07101fee;backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;justify-content:center;gap:12px;padding:10px 16px}
+    .btn{border:none;border-radius:999px;padding:10px 26px;font-weight:700;font-size:14px;cursor:pointer;transition:transform .15s,box-shadow .15s}
+    .btn-prev{background:#1a2d4a;color:var(--sub)}.btn-prev:hover{background:#243e63}
+    .btn-next{background:linear-gradient(120deg,var(--c1),#4db8ff);color:#04111f;box-shadow:0 6px 20px #00cfff35}
+    .btn-next:hover{transform:translateY(-2px);box-shadow:0 10px 28px #00cfff55}
+    .btn-submit{background:linear-gradient(120deg,var(--c3),#00cfff);color:#04111f}
+    .modal-bg{display:none;position:fixed;inset:0;background:#000a;backdrop-filter:blur(4px);z-index:100;align-items:center;justify-content:center}
+    .modal-bg.open{display:flex}
+    .modal{background:#0d1b30;border:1px solid var(--line);border-radius:20px;padding:28px 26px;max-width:480px;width:90%;animation:rise .25s ease both}
+    .modal h2{font-size:20px;margin-bottom:8px;color:#fff}
+    .modal p{color:var(--sub);font-size:14px;margin-bottom:18px;line-height:1.7}
+    .modal-btns{display:flex;gap:10px;flex-wrap:wrap}
+    .mbtn{flex:1;border:none;border-radius:999px;padding:11px 16px;font-weight:700;font-size:14px;cursor:pointer}
+    .mbtn-submit{background:linear-gradient(120deg,var(--c1),#4db8ff);color:#04111f}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <div class="topbar">
+    <div class="logo">MME · 自适应测评</div>
+    <span class="mode-badge">🎯 自适应模式</span>
+  </div>
+  <div class="prog-wrap">
+    <div class="prog-meta">
+      <span id="prog-label">第 1 题</span>
+      <span id="prog-pct">0%</span>
+    </div>
+    <div class="prog-bar"><div class="prog-fill" id="prog-fill" style="width:0%"></div></div>
+  </div>
+  <div class="stats">
+    <div class="stat-item">能力值: <span class="stat-val" id="theta">0.00</span></div>
+    <div class="stat-item">标准误: <span class="stat-val" id="se">1.00</span></div>
+    <div class="stat-item">已测题数: <span class="stat-val" id="nq">0</span></div>
+  </div>
+  <div id="quiz-area"></div>
+</div>
+
+<div class="nav">
+  <button class="btn btn-prev" id="btn-prev" onclick="goPrev()" style="display:none">上一题</button>
+  <button class="btn btn-next" id="btn-next" onclick="goNext()">下一题</button>
+  <button class="btn btn-submit" id="btn-submit" onclick="openSubmit()" style="display:none">提交答题</button>
+</div>
+
+<div class="modal-bg" id="submit-modal">
+  <div class="modal">
+    <h2>准备提交？</h2>
+    <p id="modal-msg"></p>
+    <div class="modal-btns">
+      <button class="mbtn" onclick="closeSubmit()" style="background:#1a2d4a;color:var(--text)">继续答题</button>
+      <button class="mbtn mbtn-submit" onclick="doSubmit()">确认提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const TOTAL = {{ total }};
+let currentIdx = 0, currentQid = null, responses = {};
+
+function escHtml(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function initKatex(){
+  renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false},{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}],throwOnError:false});
+}
+function renderIn(el){
+  if(window.renderMathInElement) renderMathInElement(el,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false},{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}],throwOnError:false});
+}
+
+async function loadQ(idx){
+  const r=await fetch(`/adaptive-question/${idx}`);
+  if(!r.ok)return;
+  const q=await r.json();
+  currentIdx=idx; currentQid=q.id;
+  const saved=responses[q.id]||q.saved||[];
+  const optHtml=Object.entries(q.options).map(([k,v])=>
+    `<label id="lbl-${k}" class="${saved.includes(k)?'sel':''}"><input type="checkbox" value="${k}" ${saved.includes(k)?'checked':''} onchange="toggleOpt('${k}',this.checked,'${q.id}')"><span class="opt-l">${k}.</span><span class="opt-t">${escHtml(v)}</span></label>`
+  ).join('');
+  document.getElementById('quiz-area').innerHTML=
+    `<div class="card"><div class="qid">${q.id}</div><div class="stem">${escHtml(q.text)}</div><div class="opts">${optHtml}</div></div>`;
+  renderIn(document.getElementById('quiz-area'));
+  const pct=Math.round((idx+1)/q.total*100);
+  document.getElementById('prog-fill').style.width=pct+'%';
+  document.getElementById('prog-pct').textContent=pct+'%';
+  document.getElementById('prog-label').textContent=`第 ${idx+1} 题`;
+  document.getElementById('btn-prev').style.display=idx>0?'':'none';
+  document.getElementById('btn-next').style.display='';
+  document.getElementById('btn-submit').style.display='none';
+}
+
+function toggleOpt(k,checked,qid){
+  if(!responses[qid])responses[qid]=[];
+  if(checked){if(!responses[qid].includes(k))responses[qid].push(k);}
+  else responses[qid]=responses[qid].filter(x=>x!==k);
+  document.getElementById('lbl-'+k).classList.toggle('sel',checked);
+}
+
+async function saveAns(qid){
+  const r=await fetch('/adaptive-answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:qid,selected:responses[qid]||[]})});
+  const data=await r.json();
+  document.getElementById('theta').textContent=data.theta.toFixed(2);
+  document.getElementById('se').textContent=data.se.toFixed(3);
+  document.getElementById('nq').textContent=data.n_questions;
+  if(data.stop){
+    document.getElementById('btn-next').style.display='none';
+    document.getElementById('btn-submit').style.display='';
+    document.getElementById('modal-msg').textContent=`已完成 ${data.n_questions} 道题。${data.reason}`;
+  }else if(data.next_idx!==undefined){
+    setTimeout(()=>loadQ(data.next_idx),300);
+  }
+}
+
+async function goNext(){
+  if(currentQid)await saveAns(currentQid);
+}
+async function goPrev(){
+  if(currentIdx>0)loadQ(currentIdx-1);
+}
+
+function openSubmit(){
+  document.getElementById('submit-modal').classList.add('open');
+}
+function closeSubmit(){
+  document.getElementById('submit-modal').classList.remove('open');
+}
+async function doSubmit(){
+  const r=await fetch('/adaptive-submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({})});
+  document.open();document.write(await r.text());document.close();
+}
+
+loadQ(0);
+</script>
+</body></html>

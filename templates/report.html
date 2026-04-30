@@ -12,65 +12,25 @@
     :root{--bg:#07101f;--card:#0f1a30e6;--line:#1f3050;--text:#dce9ff;--sub:#7a96c8;--c1:#00cfff;--c2:#ffba44;--c3:#63f9a0;--danger:#ff6b6b}
     *,*::before,*::after{box-sizing:border-box;margin:0}
     body{color:var(--text);font-family:"LXGW WenKai","PingFang SC",sans-serif;font-size:15px;line-height:1.7;background:radial-gradient(ellipse 1200px 500px at 0% -5%,#132a55 0%,transparent 55%),radial-gradient(ellipse 900px 400px at 105% 5%,#0d2840 0%,transparent 55%),var(--bg);min-height:100vh;padding:26px 18px 60px}
-    .wrap{max-width:1060px;margin:0 auto;display:grid;gap:18px}
-    .card{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:18px 20px}
-    .ct{font-size:14px;font-weight:700;color:var(--c2);margin-bottom:14px;display:flex;align-items:center;gap:7px}
-    .ct::before{content:'';width:3px;height:16px;background:var(--c2);border-radius:2px;flex-shrink:0}
-    .hero{border:1px solid var(--line);background:linear-gradient(130deg,#101f3c,#08101e);border-radius:20px;padding:24px 28px}
-    .hero-lbl{font-size:12px;color:var(--sub);letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
-    .hero h1{font-size:26px;margin-bottom:12px}
-    .sr{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
-    .sb{font-size:58px;font-weight:800;color:var(--c1);line-height:1}
-    .sd{font-size:24px;color:var(--sub)}
-    .sp{font-size:18px;color:var(--c3);font-weight:700}
-    .theta{color:var(--sub);font-size:13px;margin-bottom:14px}
-    .ov{line-height:1.9;font-size:15px}
-    .good{color:var(--c3)}.bad{color:var(--danger)}.neu{color:var(--c2)}
-    .mg{display:grid;gap:10px}
-    .mr{display:flex;align-items:center;gap:10px}
-    .mn{width:148px;flex-shrink:0;font-size:13px;color:var(--sub)}
-    .mbb{flex:1;height:10px;background:#1a2d4a;border-radius:5px;overflow:hidden}
-    .mbf{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--c1),var(--c3))}
-    .mp{width:42px;text-align:right;font-size:13px;font-weight:700;color:var(--c2)}
-    .mc{width:60px;text-align:right;font-size:12px;color:var(--sub)}
-    .g2{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
-    @media(max-width:700px){.g2{grid-template-columns:1fr}}
-    #radar{width:100%;height:400px}
-    .el{list-style:none;padding:0;display:grid;gap:8px}
-    .el li{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding-bottom:8px;border-bottom:1px dashed #1e3256}
-    .el li:last-child{border:none;padding:0}
-    .ec{color:#ccdcff;flex:1;line-height:1.5}
-    .en{flex-shrink:0;color:var(--danger);font-weight:700;font-size:13px;background:#ff6b6b14;border:1px solid #ff6b6b33;border-radius:999px;padding:1px 9px}
-    .dt{width:100%;border-collapse:collapse;font-size:13px}
-    .dt th{padding:7px 10px;text-align:left;color:var(--sub);border-bottom:1px solid var(--line);white-space:nowrap}
-    .dt td{padding:6px 10px;border-bottom:1px solid #111f38;vertical-align:middle}
-    .dt tr:hover td{background:#0e1e38}
-    .ca{color:var(--c3);font-weight:700}.sa{color:var(--c2);font-weight:700}
-    .pb{height:6px;border-radius:3px;background:var(--line);overflow:hidden;min-width:50px}
-    .pf{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--c1),var(--c3))}
-    .exl{display:grid;gap:12px}
-    .xc{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#08111e}
-    .xc.ok{border-color:#1a4a2a}.xc.err{border-color:#4a1a1a}
-    .xh{display:flex;gap:10px;align-items:center;margin-bottom:8px;flex-wrap:wrap}
-    .xc .qi{font-size:12px;font-weight:700;letter-spacing:1px}
-    .xc.ok .qi{color:var(--c3)}.xc.err .qi{color:var(--danger)}
-    .bdg{font-size:11px;border-radius:999px;padding:2px 8px;border:1px solid currentColor}
-    .bok{color:var(--c3);border-color:#1a6a2a}.berr{color:var(--danger);border-color:#6a1a1a}
-    .xstem{font-size:14px;margin-bottom:10px;line-height:1.8;word-break:break-word}
-    .ar{font-size:13px;margin:4px 0}
-    .albl{color:var(--sub);margin-right:6px}
-    .dn{font-size:13px;color:#e0a8a8;margin-top:8px;padding-top:8px;border-top:1px dashed #3a1a1a;line-height:1.7}
-    .sol{font-size:13px;color:#b8d4ff;margin-top:8px;padding-top:8px;border-top:1px dashed #1e3a5a;line-height:1.85;background:#061220;border-radius:8px;padding:10px 12px;}
-    .sol-lbl{color:var(--c1);font-weight:700;margin-right:6px}
-    .mt{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:1px 7px;color:var(--sub)}
-    .retry{display:inline-block;margin-top:6px;padding:8px 20px;border-radius:999px;background:linear-gradient(120deg,var(--c1),#4db8ff);color:#04111f;font-weight:700;text-decoration:none;font-size:14px}
-    .hlnk{display:inline-block;margin-top:6px;margin-left:10px;padding:8px 20px;border-radius:999px;border:1px solid var(--line);color:var(--sub);text-decoration:none;font-size:14px}
-    details summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;color:var(--c2);font-size:14px;font-weight:700;padding:4px 0}
-    details summary::-webkit-details-marker{display:none}
-    details summary::before{content:'\25B6';font-size:10px;transition:transform .2s}
-    details[open] summary::before{transform:rotate(90deg)}
-    .inner{padding-top:12px}
-    .tips{color:var(--sub);font-size:13px}
+    .wrap{max-width:1060px;margin:0 auto;display:grid;gap:18px}.card{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:18px 20px}
+    .ct{font-size:14px;font-weight:700;color:var(--c2);margin-bottom:14px;display:flex;align-items:center;gap:7px}.ct::before{content:'';width:3px;height:16px;background:var(--c2);border-radius:2px;flex-shrink:0}
+    .hero{border:1px solid var(--line);background:linear-gradient(130deg,#101f3c,#08101e);border-radius:20px;padding:24px 28px}.hero-lbl{font-size:12px;color:var(--sub);letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+    .hero h1{font-size:26px;margin-bottom:12px}.sr{display:flex;align-items:baseline;gap:10px;margin-bottom:8px;flex-wrap:wrap}.sb{font-size:58px;font-weight:800;color:var(--c1);line-height:1}.sd{font-size:24px;color:var(--sub)}.sp{font-size:18px;color:var(--c3);font-weight:700}
+    .theta{color:var(--sub);font-size:13px;margin-bottom:14px}.meta-line{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.pill{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:#bfdfff;background:#00cfff12}
+    .ov{line-height:1.9;font-size:15px}.good{color:var(--c3)}.bad{color:var(--danger)}.neu{color:var(--c2)}
+    .mg{display:grid;gap:10px}.mr{display:flex;align-items:center;gap:10px}.mn{width:148px;flex-shrink:0;font-size:13px;color:var(--sub)}.mbb{flex:1;height:10px;background:#1a2d4a;border-radius:5px;overflow:hidden}.mbf{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--c1),var(--c3))}.mp{width:42px;text-align:right;font-size:13px;font-weight:700;color:var(--c2)}.mc{width:60px;text-align:right;font-size:12px;color:var(--sub)}
+    .g2{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}@media(max-width:860px){.g2,.g3{grid-template-columns:1fr}}
+    #radar{width:100%;height:400px}.el{list-style:none;padding:0;display:grid;gap:8px}.el li{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding-bottom:8px;border-bottom:1px dashed #1e3256}.el li:last-child{border:none;padding:0}.ec{color:#ccdcff;flex:1;line-height:1.5}.en{flex-shrink:0;color:var(--danger);font-weight:700;font-size:13px;background:#ff6b6b14;border:1px solid #ff6b6b33;border-radius:999px;padding:1px 9px}
+    .act-list{display:grid;gap:10px}.act{border:1px solid #1e3556;background:#09172a;border-radius:12px;padding:12px 14px;color:#d7e7ff;line-height:1.8}
+    .dt{width:100%;border-collapse:collapse;font-size:13px}.dt th{padding:7px 10px;text-align:left;color:var(--sub);border-bottom:1px solid var(--line);white-space:nowrap}.dt td{padding:6px 10px;border-bottom:1px solid #111f38;vertical-align:middle}.dt tr:hover td{background:#0e1e38}
+    .ca{color:var(--c3);font-weight:700}.sa{color:var(--c2);font-weight:700}.pb{height:6px;border-radius:3px;background:var(--line);overflow:hidden;min-width:50px}.pf{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--c1),var(--c3))}
+    .exl{display:grid;gap:12px}.xc{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#08111e}.xc.ok{border-color:#1a4a2a}.xc.err{border-color:#4a1a1a}.xh{display:flex;gap:10px;align-items:center;margin-bottom:8px;flex-wrap:wrap}.xc .qi{font-size:12px;font-weight:700;letter-spacing:1px}.xc.ok .qi{color:var(--c3)}.xc.err .qi{color:var(--danger)}
+    .bdg{font-size:11px;border-radius:999px;padding:2px 8px;border:1px solid currentColor}.bok{color:var(--c3);border-color:#1a6a2a}.berr{color:var(--danger);border-color:#6a1a1a}.xstem{font-size:14px;margin-bottom:10px;line-height:1.8;word-break:break-word}.ar{font-size:13px;margin:4px 0}.albl{color:var(--sub);margin-right:6px}
+    .opts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0}@media(max-width:680px){.opts-grid{grid-template-columns:1fr}}
+    .opt-item{border:1px solid #1f3152;border-radius:8px;padding:6px 8px;font-size:12px;line-height:1.6;color:#cfe0ff;background:#0a1628}.opt-item.correct{border-color:#1a6a2a;background:#123019;color:#d7ffe2}.opt-item.selected{box-shadow:0 0 0 1px #ffba44 inset}.opt-tag{font-weight:700;color:var(--c2);margin-right:4px}
+    .dn{font-size:13px;color:#e0a8a8;margin-top:8px;padding-top:8px;border-top:1px dashed #3a1a1a;line-height:1.7}.sol{font-size:13px;color:#b8d4ff;margin-top:8px;padding-top:8px;border-top:1px dashed #1e3a5a;line-height:1.85;background:#061220;border-radius:8px;padding:10px 12px}.sol-lbl{color:var(--c1);font-weight:700;margin-right:6px}.mt{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:1px 7px;color:var(--sub)}
+    .retry{display:inline-block;margin-top:6px;padding:8px 20px;border-radius:999px;background:linear-gradient(120deg,var(--c1),#4db8ff);color:#04111f;font-weight:700;text-decoration:none;font-size:14px}.hlnk{display:inline-block;margin-top:6px;margin-left:10px;padding:8px 20px;border-radius:999px;border:1px solid var(--line);color:var(--sub);text-decoration:none;font-size:14px}
+    details summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;color:var(--c2);font-size:14px;font-weight:700;padding:4px 0}details summary::-webkit-details-marker{display:none}details summary::before{content:'\25B6';font-size:10px;transition:transform .2s}details[open] summary::before{transform:rotate(90deg)}.inner{padding-top:12px}.tips{color:var(--sub);font-size:13px}
   </style>
 </head>
 <body><div class="wrap">
@@ -78,9 +38,19 @@
 <section class="hero">
   <div class="hero-lbl">中学数学精准诊断报告</div>
   <h1>测评完成</h1>
+  <div class="meta-line">
+    {% if student and student.name %}<span class="pill">姓名：{{ student.name }}</span>{% endif %}
+    {% if student and student.grade %}<span class="pill">年级：{{ student.grade }}</span>{% endif %}
+    {% if student and student.class_name %}<span class="pill">班级：{{ student.class_name }}</span>{% endif %}
+    <span class="pill">记录编号：{{ record_id }}</span>
+  </div>
   <div class="sr"><span class="sb">{{ result.score_120 }}</span><span class="sd">/ 120</span><span class="sp">（{{ result.pct }}%）</span></div>
+  {% if result.assessment_mode == 'adaptive' and result.adaptive_meta %}
+  <p class="theta">自适应评估：能力值 \(\theta\) = {{ result.adaptive_meta.theta }}，标准误 = {{ result.adaptive_meta.se }}，95%置信区间 = [{{ result.adaptive_meta.ci_low }}, {{ result.adaptive_meta.ci_high }}]，作答题量 = {{ result.adaptive_meta.n_questions }}</p>
+  {% else %}
   <p class="theta">加权原始分 \(\theta_{raw}\) = {{ result.theta_raw }}</p>
-  <a class="retry" href="/">重新测评</a><a class="hlnk" href="/history">历史记录</a>
+  {% endif %}
+  <a class="retry" href="/">重新测评</a><a class="hlnk" href="/history">历史记录</a><button class="hlnk" onclick="exportPdf()" style="border:1px solid var(--line);background:transparent;cursor:pointer;font-family:inherit">导出 PDF</button>
 </section>
 
 <section class="card">
@@ -93,47 +63,35 @@
   </div>
 </section>
 
-<section class="card">
-  <div class="ct">五大模块得分率</div>
-  <div class="mg">
-    {% for m in result.module_summary %}
-    <div class="mr"><div class="mn">{{ m.label }}</div><div class="mbb"><div class="mbf" style="width:{{ m.rate }}%"></div></div><div class="mp">{{ m.rate }}%</div><div class="mc">{{ m.correct_count }}/{{ m.q_count }}</div></div>
-    {% endfor %}
+<section class="g3">
+  <div class="card">
+    <div class="ct">行动建议</div>
+    <div class="act-list">
+      {% for action in result.study_actions %}<div class="act">{{ action }}</div>{% endfor %}
+    </div>
+  </div>
+  <div class="card" style="grid-column:span 2">
+    <div class="ct">五大模块得分率</div>
+    <div class="mg">
+      {% for m in result.module_summary %}
+      <div class="mr"><div class="mn">{{ m.label }}</div><div class="mbb"><div class="mbf" style="width:{{ m.rate }}%"></div></div><div class="mp">{{ m.rate }}%</div><div class="mc">{{ m.correct_count }}/{{ m.q_count }}</div></div>
+      {% endfor %}
+    </div>
   </div>
 </section>
 
 <section class="g2">
-  <div class="card">
-    <div class="ct">能力雷达图</div>
-    <div id="radar"></div>
-  </div>
-  <div class="card">
-    <div class="ct">错因分析（高频）</div>
-    <ul class="el">
-      {% if result.error_causes %}{% for item in result.error_causes %}
-      <li><span class="ec">{{ item.cause }}</span><span class="en">{{ item.count }} 次</span></li>
-      {% endfor %}{% else %}<li><span class="ec">暂无明显错因</span><span class="en">0</span></li>{% endif %}
-    </ul>
-  </div>
+  <div class="card"><div class="ct">能力雷达图</div><div id="radar"></div></div>
+  <div class="card"><div class="ct">错因分析（高频）</div><ul class="el">{% if result.error_causes %}{% for item in result.error_causes %}<li><span class="ec">{{ item.cause }}</span><span class="en">{{ item.count }} 次</span></li>{% endfor %}{% else %}<li><span class="ec">暂无明显错因</span><span class="en">0</span></li>{% endif %}</ul></div>
 </section>
 
 <section class="card">
   <div class="ct">逐题得分明细</div>
-  <div style="overflow-x:auto">
-  <table class="dt">
-    <thead><tr><th>题号</th><th>难度</th><th>正确答案</th><th>你的作答</th><th>得分率</th><th></th></tr></thead>
-    <tbody>
+  <div style="overflow-x:auto"><table class="dt"><thead><tr><th>题号</th><th>难度</th><th>正确答案</th><th>你的作答</th><th>得分率</th><th></th></tr></thead><tbody>
     {% for d in result.details %}
-    <tr>
-      <td>{{ d.id }}</td><td>{{ d.difficulty }}</td>
-      <td class="ca">{{ d.correct|join('') }}</td>
-      <td class="sa">{{ d.selected|join('') if d.selected else '—' }}</td>
-      <td>{{ "%.0f"|format(d.partial*100) }}%</td>
-      <td><div class="pb"><div class="pf" style="width:{{ "%.1f"|format(d.partial*100) }}%"></div></div></td>
-    </tr>
+    <tr><td>{{ d.id }}</td><td>{{ d.difficulty }}</td><td class="ca">{{ d.correct|join('') }}</td><td class="sa">{{ d.selected|join('') if d.selected else '—' }}</td><td>{{ "%.0f"|format(d.partial*100) }}%</td><td><div class="pb"><div class="pf" style="width:{{ "%.1f"|format(d.partial*100) }}%"></div></div></td></tr>
     {% endfor %}
-    </tbody>
-  </table></div>
+  </tbody></table></div>
 </section>
 
 <section class="card">
@@ -142,12 +100,9 @@
     <div class="inner exl">
     {% for e in result.explanations %}
     <div class="xc {{ 'ok' if e.is_correct else 'err' }}">
-      <div class="xh">
-        <span class="qi">{{ e.id }}</span>
-        <span class="mt">{{ e.module }}</span>
-        {% if e.is_correct %}<span class="bdg bok">✓ 完全正确</span>{% else %}<span class="bdg berr">✗ 有误</span>{% endif %}
-      </div>
+      <div class="xh"><span class="qi">{{ e.id }}</span><span class="mt">{{ e.module }}</span>{% if e.is_correct %}<span class="bdg bok">✓ 完全正确</span>{% else %}<span class="bdg berr">✗ 有误</span>{% endif %}</div>
       <div class="xstem">{{ e.text }}</div>
+      <div class="opts-grid">{% for letter, opt_text in e.options.items() %}<div class="opt-item {{ 'correct' if letter in e.correct else '' }} {{ 'selected' if letter in e.selected else '' }}"><span class="opt-tag">{{ letter }}.</span>{{ opt_text }}</div>{% endfor %}</div>
       <div class="ar"><span class="albl">正确答案：</span><span class="ca">{% for opt in e.correct %}{{ opt }}{% if not loop.last %}、{% endif %}{% endfor %}</span></div>
       <div class="ar"><span class="albl">你的作答：</span><span class="sa">{% if e.selected %}{% for opt in e.selected %}{{ opt }}{% if not loop.last %}、{% endif %}{% endfor %}{% else %}未作答{% endif %}</span></div>
       {% if e.diag_notes %}<div class="dn">{% for note in e.diag_notes %}{{ note }}{% if not loop.last %}<br>{% endif %}{% endfor %}</div>{% endif %}
@@ -165,6 +120,6 @@ const rd={{ result.radar|tojson }};
 const c=echarts.init(document.getElementById('radar'));
 c.setOption({tooltip:{},radar:{indicator:rd.map(x=>({name:x.tag,max:100})),splitNumber:5,axisName:{color:'#c0d4ff',fontSize:12},splitLine:{lineStyle:{color:'rgba(100,140,220,.25)'}},splitArea:{areaStyle:{color:['rgba(15,26,48,.4)','rgba(15,26,48,.65)']}},axisLine:{lineStyle:{color:'rgba(0,207,255,.25)'}}},series:[{type:'radar',data:[{value:rd.map(x=>x.value),name:'能力画像',areaStyle:{color:'rgba(0,207,255,.22)'},lineStyle:{color:'#00cfff',width:2},itemStyle:{color:'#ffba44'}}]}]});
 window.addEventListener('resize',()=>c.resize());
+function exportPdf(){document.querySelectorAll('details').forEach(d=>d.open=true);window.print();}
 </script>
 </body></html>
-

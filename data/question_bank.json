@@ -1,0 +1,4132 @@
+{
+  "meta": {
+    "version": 3,
+    "question_count": 150,
+    "source": [
+      "questions_master.csv",
+      "questions_override.json"
+    ],
+    "note": "CSV workflow activated — IRT params auto-generated",
+    "irt_config": {
+      "diff_raw_range": [
+        1.0,
+        5.5
+      ],
+      "irt_b_range": [
+        -3,
+        3
+      ],
+      "model": "2PL"
+    }
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "下列关于实数的说法中，正确的有（ ）",
+      "options": {
+        "A": "$0$ 既不是正数也不是负数，但它是整数",
+        "B": "$\\sqrt{4}$ 是一个无理数",
+        "C": "无理数是无限不循环小数",
+        "D": "每一个实数在数轴上都有唯一的对应点"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "A1"
+      ],
+      "diag": {
+        "B": "E1: 误认根号项必为无理数"
+      },
+      "solution": "有理数与无理数的判断。A. 0 既不是正数也不是负数，但它是整数 ✓；B. $\\sqrt{4}=2$ 是有理数，不是无理数 ✗；C. 无理数是无限不循环小数 ✓；D. 每一个实数在数轴上都有唯一的对应点 ✓。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "A02",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "已知 $|a| = 5$，则关于 $a$ 的值，说法正确的有（ ）",
+      "options": {
+        "A": "$a=5$",
+        "B": "$a=5$ 或 $a=-5$",
+        "C": "到原点距离为 5",
+        "D": "$a$ 的相反数是 $-5$"
+      },
+      "answer": [
+        "B",
+        "C"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "A1"
+      ],
+      "diag": {
+        "A": "E1: 忽略绝对值的双解性",
+        "D": "E3: 符号逻辑混乱"
+      },
+      "solution": "绝对值的定义与性质。由 $|a|=5$ 得 $a=5$ 或 $a=-5$，所以 A 错；B 正确；C 正确（绝对值的几何意义）；D 错（当 $a=-5$ 时相反数是 5）。",
+      "irt_b": -3.0,
+      "irt_a": 1.1
+    },
+    {
+      "id": "A03",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "用科学记数法表示的数 $2.4 \\times 10^8$，其原数的整数位数是（ ）",
+      "options": {
+        "A": "8位",
+        "B": "9位",
+        "C": "10位",
+        "D": "无法确定"
+      },
+      "answer": [
+        "B"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A1"
+      ],
+      "diag": {
+        "A": "E1: a的取值范围错误",
+        "D": "E2: 位数数错"
+      },
+      "solution": "科学记数法与位数。$240{,}000{,}000=2.4\\times10^8$，B 正确；精确到亿位为 $2\\times10^8$，C 正确；该数有 9 位整数，D 正确；A 错。",
+      "irt_b": -1.667,
+      "irt_a": 1.3
+    },
+    {
+      "id": "A04",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "下列运算正确的有（ ）",
+      "options": {
+        "A": "$a^2 \\cdot a^3 = a^5$",
+        "B": "$(a^2)^3 = a^6$",
+        "C": "$(ab)^2 = a^2b^2$",
+        "D": "$a^6 \\div a^2 = a^3$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A2"
+      ],
+      "diag": {
+        "B": "E1: 幂的乘方与同底数幂混淆",
+        "D": "E1: 除法法则误用"
+      },
+      "solution": "幂的运算法则。$a^2\\cdot a^3=a^5$ ✓；$(a^2)^3=a^6$ ✓（不是 $a^5$）；$(ab)^2=a^2b^2$ ✓；$a^6\\div a^2=a^4$ ✗（不是 $a^3$）。",
+      "irt_b": -1.667,
+      "irt_a": 1.3
+    },
+    {
+      "id": "A05",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "下列属于最简二次根式的有（ ）",
+      "options": {
+        "A": "$\\sqrt{3}$",
+        "B": "$\\sqrt{8}$",
+        "C": "$\\sqrt{1/2}$",
+        "D": "$\\sqrt{7}$"
+      },
+      "answer": [
+        "A",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A1"
+      ],
+      "diag": {
+        "B": "E4: 未化简到最简",
+        "C": "E1: 分母含根号"
+      },
+      "solution": "最简二次根式的判断。最简二次根式要求：根号内无完全平方因子，分母无根号。$\\sqrt{3}$ ✓；$\\sqrt{8}=2\\sqrt{2}$ 未化简 ✗；$\\sqrt{\\frac{1}{2}}=\\frac{\\sqrt{2}}{2}$ 分母有根号 ✗；$\\sqrt{7}$ ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.3
+    },
+    {
+      "id": "A06",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "关于 $-x^2y+3xy-1$，正确的有（ ）",
+      "options": {
+        "A": "三次三项式",
+        "B": "系数是 -1",
+        "C": "常数项是 1",
+        "D": "是整式"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "A2"
+      ],
+      "diag": {
+        "C": "E1: 忽略常数项前的符号"
+      },
+      "solution": "多项式的性质。$-x^2y+3xy-1$ 的最高次项是 $-x^2y$（次数为 3），所以是三次三项式 ✓；最高次项系数是 $-1$ ✓；常数项是 $-1$ 不是 1 ✗；是整式 ✓。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "A07",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "化简 $(2x-3y)-(x-y)$ 包含（ ）",
+      "options": {
+        "A": "$x$",
+        "B": "$-2y$",
+        "C": "$-4y$",
+        "D": "$x-2y$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A2"
+      ],
+      "diag": {
+        "C": "E2: 去括号未变号"
+      },
+      "solution": "整式的化简。$(2x-3y)-(x-y)=2x-3y-x+y=x-2y$，包含项 $x$ ✓、$-2y$ ✓；不包含 $-4y$ ✗；$x-2y$ 是整体结果 ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "A08",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "属于因式分解的有（ ）",
+      "options": {
+        "A": "$x^2-1=(x+1)(x-1)$",
+        "B": "$x(x-1)=x^2-x$",
+        "C": "$m^2-m=m(m-1)$",
+        "D": "$x^2+1=(x+1)(x-1)$"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A3"
+      ],
+      "diag": {
+        "B": "E1: 混淆整式乘法与因式分解",
+        "D": "E1: 乱套公式"
+      },
+      "solution": "因式分解的定义。因式分解是将多项式化为几个因式的乘积。$x^2-1=(x+1)(x-1)$ ✓；$x(x-1)=x^2-x$ 是展开 ✗；$m^2-m=m(m-1)$ ✓；$x^2+1$ 无法在实数范围内分解 ✗。",
+      "irt_b": -1.667,
+      "irt_a": 1.3
+    },
+    {
+      "id": "A09",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "分式 $\\frac{x-1}{x}$ 有意义的 $x$ 包括（ ）",
+      "options": {
+        "A": "1",
+        "B": "-1",
+        "C": "0",
+        "D": "2"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "A4"
+      ],
+      "diag": {
+        "C": "E1: 忽略分母不为0"
+      },
+      "solution": "分式有意义的条件。分式有意义需要分母不为 0，即 $x\\neq0$。选项 1、-1、2 都满足，但 0 不满足。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "A10",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "若 $\\sqrt{(a-3)^2}=3-a$，则 $a$ 可能取（ ）",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "0"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A1"
+      ],
+      "diag": {
+        "C": "E1: 忽视算术平方根的非负性定义"
+      },
+      "solution": "算术平方根的非负性。$\\sqrt{(a-3)^2}=|a-3|=3-a$ 要求 $a-3\\le0$，即 $a\\le3$。满足条件的有 2、3、0，不满足的有 4。",
+      "irt_b": -0.333,
+      "irt_a": 1.0
+    },
+    {
+      "id": "A11",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "$(x-y+1)(x+y-1)$ 变形正确的有（ ）",
+      "options": {
+        "A": "$[x-(y-1)][x+(y-1)]$",
+        "B": "$x^2-(y-1)^2$",
+        "C": "$(x-y)^2-1$",
+        "D": "$x^2-y^2+2y-1$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A2",
+        "C4"
+      ],
+      "diag": {
+        "C": "E2: 分组分解符号错误"
+      },
+      "solution": "平方差公式的应用。$(x-y+1)(x+y-1)=[x-(y-1)][x+(y-1)]=x^2-(y-1)^2=x^2-y^2+2y-1$。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A12",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "$a^3-ab^2$ 分解因式包含（ ）",
+      "options": {
+        "A": "$a$",
+        "B": "$a^2-b^2$",
+        "C": "$a+b$",
+        "D": "$a-b$"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A3",
+        "C4"
+      ],
+      "diag": {
+        "B": "E4: 分解不彻底"
+      },
+      "solution": "因式分解的彻底性。$a^3-ab^2=a(a^2-b^2)=a(a+b)(a-b)$，包含因式 $a$ ✓、$a+b$ ✓、$a-b$ ✓；$a^2-b^2$ 是中间步骤不是最终因式 ✗。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A13",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "$(\\frac{1}{x-1} - \\frac{1}{x+1}) \\div \\frac{2}{x^2-1}$ 结果为（ ）",
+      "options": {
+        "A": "$\\frac{2}{x^2-1}$",
+        "B": "1",
+        "C": "$x \\neq \\pm 1$",
+        "D": "$x$ 可为 0"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A4",
+        "C3"
+      ],
+      "diag": {
+        "D": "E3: 忽视分式定义域（分母不能为0）"
+      },
+      "solution": "分式的化简与定义域。$\\left(\\dfrac{1}{x-1}-\\dfrac{1}{x+1}\\right)\\div\\dfrac{2}{x^2-1}$，括号内通分得 $\\dfrac{2}{x^2-1}$ ✓；除以 $\\dfrac{2}{x^2-1}$ 得 1 ✓；$x\\neq\\pm1$ ✓；$x=0$ 可以取 ✓。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A14",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "$\\sqrt{12}-\\sqrt{1/3}+1$ 结果有（ ）",
+      "options": {
+        "A": "$2\\sqrt{3}-\\frac{\\sqrt{3}}{3}+1$",
+        "B": "$\\frac{5\\sqrt{3}}{3}+1$",
+        "C": "$\\frac{5\\sqrt{3}+3}{3}$",
+        "D": "$\\frac{7\\sqrt{3}}{3}$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A1",
+        "C3"
+      ],
+      "diag": {
+        "D": "E2: 分母有理化或零次幂计算错误"
+      },
+      "solution": "根式的化简与运算。$\\sqrt{12}=2\\sqrt{3}$，$\\sqrt{\\frac{1}{3}}=\\dfrac{\\sqrt{3}}{3}$，$(\\pi-3)^0=1$，所以 $2\\sqrt{3}-\\dfrac{\\sqrt{3}}{3}+1=\\dfrac{5\\sqrt{3}}{3}+1$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A15",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "$1+3+5+...+(2n-1)$ 等于（ ）",
+      "options": {
+        "A": "$n^2$",
+        "B": "前 $n$ 个奇数和",
+        "C": "$(n+1)^2$",
+        "D": "结果必为正"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "C5",
+        "C2"
+      ],
+      "diag": {},
+      "solution": "数列规律的归纳。$n^2-(n-1)^2=2n-1$，前 $n$ 个奇数和为 $1+3+5+\\cdots+(2n-1)=n^2$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A16",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "下列关于实数的结论中，正确的有（ ）",
+      "options": {
+        "A": "$|-3| = 3$",
+        "B": "$(-2)^2 = -4$",
+        "C": "$\\sqrt{9} = \\pm 3$",
+        "D": "无理数包括无限不循环小数"
+      },
+      "answer": [
+        "A",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A1",
+        "C1"
+      ],
+      "diag": {
+        "B": "E2: 幂运算符号错误",
+        "C": "E1: 混淆算术平方根与平方根"
+      },
+      "solution": "实数基础。A. 正确；B. 应为4；C. $\\sqrt{9}=3$；D. 正确。",
+      "irt_b": -1.667,
+      "irt_a": 1.5
+    },
+    {
+      "id": "A17",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "关于代数式 $\\sqrt{(x-2)^2}$ 的性质，正确的有（ ）",
+      "options": {
+        "A": "其值恒为 $x-2$",
+        "B": "当 $x=2$ 时，其值为 $0$",
+        "C": "当 $x<2$ 时，其值为 $2-x$",
+        "D": "它是二次根式"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A1",
+        "C1"
+      ],
+      "diag": {
+        "A": "E1: 忽略绝对值定义"
+      },
+      "solution": "二次根式性质。$\\sqrt{a^2}=|a|$，分 $x \\ge 2$ 和 $x < 2$ 讨论。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A18",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "将 $0.0000314$ 用科学记数法表示，相关描述正确的有（ ）",
+      "options": {
+        "A": "可表示为 $3.14 \\times 10^{-5}$",
+        "B": "指数 $n$ 为 $-5$",
+        "C": "可表示为 $0.314 \\times 10^{-4}$",
+        "D": "其原数有 4 个连续的 0"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A1",
+        "C1"
+      ],
+      "diag": {
+        "C": "E1: a的范围不符合规范",
+        "D": "E2: 位数数错"
+      },
+      "solution": "科学记数法。$a \\times 10^n$，$1 \\le |a| < 10$。",
+      "irt_b": -1.667,
+      "irt_a": 1.5
+    },
+    {
+      "id": "A19",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "下列幂的运算法则中，结论正确的有（ ）",
+      "options": {
+        "A": "$a^2 \\cdot a^3 = a^5$",
+        "B": "$(a^3)^2 = a^5$",
+        "C": "$(ab)^2 = a^2b^2$",
+        "D": "$a^6 \\div a^2 = a^3$"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A2",
+        "C1"
+      ],
+      "diag": {
+        "B": "E1: 幂的乘方应指数相乘",
+        "D": "E1: 同底数幂除法应指数相减"
+      },
+      "solution": "幂的运算。A, C 符合法则；B 应为 $a^6$；D 应为 $a^4$。",
+      "irt_b": -0.333,
+      "irt_a": 1.5
+    },
+    {
+      "id": "A20",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "若 $x+y=3, xy=2$，则下列代数式的值正确的有（ ）",
+      "options": {
+        "A": "$x^2+y^2=5$",
+        "B": "$x^2y+xy^2=6$",
+        "C": "$(x-y)^2=1$",
+        "D": "$x^2+y^2=9$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A2",
+        "C1"
+      ],
+      "diag": {
+        "D": "E2: 忽略完全平方公式交叉项"
+      },
+      "solution": "乘法公式变形。$x^2+y^2=(x+y)^2-2xy=5$；$xy(x+y)=6$；$(x-y)^2=(x+y)^2-4xy=1$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A21",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "下列属于最简二次根式的有（ ）",
+      "options": {
+        "A": "$\\sqrt{5}$",
+        "B": "$\\sqrt{12}$",
+        "C": "$\\sqrt{1/3}$",
+        "D": "$\\sqrt{a^2+1}$"
+      },
+      "answer": [
+        "A",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A1",
+        "C1"
+      ],
+      "diag": {
+        "B": "E4: 含开得尽方的因数",
+        "C": "E1: 被开方数含分母"
+      },
+      "solution": "最简二次根式。B可化为 $2\\sqrt{3}$；C可化为 $\\sqrt{3}/3$。",
+      "irt_b": -1.667,
+      "irt_a": 1.5
+    },
+    {
+      "id": "A22",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "关于单项式 $-2x^2y$ 的描述，正确的有（ ）",
+      "options": {
+        "A": "系数是 $-2$",
+        "B": "次数是 $3$",
+        "C": "它是整式",
+        "D": "次数是 $2$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A2",
+        "C1"
+      ],
+      "diag": {
+        "D": "E1: 忽略字母 y 的指数"
+      },
+      "solution": "单项式概念。系数包含负号，次数是所有字母指数和。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A23",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "下列因式分解正确的有（ ）",
+      "options": {
+        "A": "$x^2-4 = (x+2)(x-2)$",
+        "B": "$x^2+2x+1 = (x+1)^2$",
+        "C": "$x^2+4 = (x+2)(x-2)$",
+        "D": "$a^2-a = a(a-1)$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A2",
+        "C4"
+      ],
+      "diag": {
+        "C": "E1: 平方和不能直接分解"
+      },
+      "solution": "因式分解。C 无法在实数范围内分解。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A24",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "关于分式 $\\frac{x-1}{x^2-1}$，下列说法正确的有（ ）",
+      "options": {
+        "A": "当 $x=1$ 时，分式的值为 $0$",
+        "B": "当 $x \\neq \\pm 1$ 时，分式有意义",
+        "C": "它可以约分为 $\\frac{1}{x+1}$",
+        "D": "当 $x=0$ 时，其值为 $1$"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A4",
+        "C1"
+      ],
+      "diag": {
+        "A": "E3: 忽略分母不能为0"
+      },
+      "solution": "分式性质。$x=1$ 时分母为 0，分式无意义。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A25",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "$\\sqrt{64}$ 的平方根相关结论正确的有（ ）",
+      "options": {
+        "A": "$\\sqrt{64} = 8$",
+        "B": "8 的平方根是 $\\pm \\sqrt{8}$",
+        "C": "其结果包含 $2\\sqrt{2}$ 和 $-2\\sqrt{2}$",
+        "D": "其结果只有 $2\\sqrt{2}$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "A1",
+        "C1"
+      ],
+      "diag": {
+        "D": "E1: 忽略负平方根"
+      },
+      "solution": "平方根概念。先求 $\\sqrt{64}=8$，再求 8 的平方根。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A26",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "若 $3x^my^2$ 与 $-2x^3y^n$ 是同类项，则（ ）",
+      "options": {
+        "A": "$m=3$",
+        "B": "$n=2$",
+        "C": "$m+n=5$",
+        "D": "$m \\cdot n = 6$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A2",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "同类项定义。相同字母指数必相同。",
+      "irt_b": -1.667,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A27",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "计算 $(x-1)(x+2)$ 的展开项，正确的有（ ）",
+      "options": {
+        "A": "二次项系数为 1",
+        "B": "一次项系数为 1",
+        "C": "常数项为 $-2$",
+        "D": "常数项为 $2$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A2",
+        "C3"
+      ],
+      "diag": {
+        "D": "E2: 符号计算错误"
+      },
+      "solution": "多项式乘法。展开得 $x^2+x-2$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A28",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "已知 $x + 1/x = 3$，则（ ）",
+      "options": {
+        "A": "$x^2 + 1/x^2 = 7$",
+        "B": "$x^2 + 1/x^2 = 9$",
+        "C": "$(x-1/x)^2 = 5$",
+        "D": "$x^4 + 1/x^4 = 47$"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "A2",
+        "C4"
+      ],
+      "diag": {
+        "B": "E2: 忽略完全平方交叉项"
+      },
+      "solution": "乘法公式综合。$(x+1/x)^2-2=7$；$(x-1/x)^2=(x+1/x)^2-4=5$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A29",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "比较大小，正确的结论有（ ）",
+      "options": {
+        "A": "$2\\sqrt{3} < 3\\sqrt{2}$",
+        "B": "$\\sqrt{3}-1 > 1$",
+        "C": "$1/2 > 1/3$",
+        "D": "$\\sqrt{2} > 1.41$"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A1",
+        "C2"
+      ],
+      "diag": {
+        "B": "E2: 估算错误"
+      },
+      "solution": "实数比较。$12<18$；$\\sqrt{5} \\approx 2.236$；$\\sqrt{2} \\approx 1.414$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "A30",
+      "module_key": "M1_Numbers_Algebra",
+      "module": "M1_Numbers_Algebra",
+      "text": "观察规律：$1=1^2, 1+3=2^2, 1+3+5=3^2$，由此推断（ ）",
+      "options": {
+        "A": "前 $n$ 个连续奇数的和为 $n^2$",
+        "B": "$1+3+...+19 = 121$",
+        "C": "$1+3+...+(2n-1) = n^2$",
+        "D": "$1+3+...+(2n+1) = (n+1)^2$"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "A2",
+        "C5"
+      ],
+      "diag": {},
+      "solution": "数字规律。B项 $19$ 是第 10 个奇数，$10^2=100$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E01",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$3x-1=2x+1$ 求解过程正确的有（ ）",
+      "options": {
+        "A": "$3x-2x=1+1$",
+        "B": "$x=2$",
+        "C": "$3x+2x=1-1$",
+        "D": "$x=-2$"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "A5"
+      ],
+      "diag": {},
+      "solution": "一元一次方程的求解。$3x-1=2x+1$ 移项得 $3x-2x=1+1$，即 $x=2$。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "E02",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$ax+y=3$ 的解是 $\\begin{cases}x=1\\\\y=2\\end{cases}$，则（ ）",
+      "options": {
+        "A": "$a=1$",
+        "B": "$a+2=3$",
+        "C": "$a$ 随变量变",
+        "D": "$a^2-1=0$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "A5"
+      ],
+      "diag": {
+        "C": "E1: 混淆变量与常数参数的概念"
+      },
+      "solution": "参数方程的求解。将 $x=1,y=2$ 代入 $ax+y=3$ 得 $a+2=3$，所以 $a=1$。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "E03",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$x^2-4=0$ 的根有（ ）",
+      "options": {
+        "A": "两个实根",
+        "B": "$x=2$",
+        "C": "$x_1=2, x_2=-2$",
+        "D": "$\\Delta=16$"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A5"
+      ],
+      "diag": {
+        "B": "E3: 漏掉负数根"
+      },
+      "solution": "一元二次方程的根。$x^2-4=0$ 即 $(x-2)(x+2)=0$，两根为 $x_1=2,x_2=-2$，$\\Delta=16>0$。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "E04",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "若 $a>b$，则正确的有（ ）",
+      "options": {
+        "A": "$a-1>b-1$",
+        "B": "$-2a<-2b$",
+        "C": "$\\frac{a}{c^2}>\\frac{b}{c^2}$ ($c \\neq 0$)",
+        "D": "$ac>bc$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A6"
+      ],
+      "diag": {
+        "D": "E1: 忽略乘数正负性对不等号的影响"
+      },
+      "solution": "不等式的性质。$a>b$ 时：$a-1>b-1$ ✓；$-2a<-2b$ ✓；$\\dfrac{a}{c^2}>\\dfrac{b}{c^2}$ 当 $c\\neq0$ 时 ✓；$ac>bc$ 需要 $c>0$ ✗。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "E05",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$2x-1 \\le 3$ 的解集特征有（ ）",
+      "options": {
+        "A": "$x \\le 2$",
+        "B": "2 处实心点",
+        "C": "2 处空心圈",
+        "D": "射线向左"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A6"
+      ],
+      "diag": {
+        "C": "E1: 混淆实心与空心圆点含义"
+      },
+      "solution": "一元一次不等式的解集。$2x-1\\le3$ 得 $x\\le2$，在数轴上用实心点表示。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "E06",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "属于分式方程的有（ ）",
+      "options": {
+        "A": "$\\frac{x}{2}+1=0$",
+        "B": "$\\frac{2}{x}+1=3$",
+        "C": "$\\frac{1}{x-1}=x$",
+        "D": "$\\frac{x-1}{\\pi}=2$"
+      },
+      "answer": [
+        "B",
+        "C"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "A4"
+      ],
+      "diag": {
+        "A": "E1: 误将含常数分母的方程视作分式方程",
+        "D": "E1: 不识别π是常数"
+      },
+      "solution": "分式方程的定义。分式方程是分母含有未知数的方程。$\\dfrac{x}{2}+1=0$ 分母是常数 ✗；$\\dfrac{2}{x}+1=3$ ✓；$\\dfrac{1}{x-1}=x$ ✓；$\\dfrac{x-1}{\\pi}=2$ 分母是常数 ✗。",
+      "irt_b": -3.0,
+      "irt_a": 1.1
+    },
+    {
+      "id": "E07",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$\\begin{cases}x+y=3\\\\x-y=1\\end{cases}$ 的结论有（ ）",
+      "options": {
+        "A": "$x=2$",
+        "B": "$y=1$",
+        "C": "$2x=4$",
+        "D": "$x+y=x-y$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A5"
+      ],
+      "diag": {
+        "D": "E2: 代数等量代换逻辑错误"
+      },
+      "solution": "二元一次方程组的求解。$x+y=3$ 和 $x-y=1$ 相加得 $2x=4$，所以 $x=2,y=1$。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "E08",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$x^2-2x+1=0$ 根的情况有（ ）",
+      "options": {
+        "A": "两不相等实根",
+        "B": "两相等实根",
+        "C": "$\\Delta=0$",
+        "D": "只有一个实根"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "A5"
+      ],
+      "diag": {
+        "A": "E1: 判别式等于0的意义理解错误"
+      },
+      "solution": "一元二次方程根的判别。$x^2-2x+1=(x-1)^2=0$ 有两个相等实根，$\\Delta=0$。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "E09",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "每车 45 人多 10 人，车 $x$ 辆，人 $y$ 个，则（ ）",
+      "options": {
+        "A": "$y=45x+10$",
+        "B": "$45x-10=y$",
+        "C": "$x$ 为正整数",
+        "D": "$x=2$ 时 $y=100$"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "C2"
+      ],
+      "diag": {
+        "B": "E5: 建模中对‘多出’与‘缺少’符号处理相反"
+      },
+      "solution": "应用题的列方程。每车 45 人多 10 人，$x$ 辆车共 $45x+10$ 人。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "E10",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$\\frac{2}{x-1}=\\frac{x+1}{x-1}$ 的解有（ ）",
+      "options": {
+        "A": "去分母得 $2=x+1$",
+        "B": "$x=1$",
+        "C": "无解",
+        "D": "增根为 1"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A5",
+        "C3"
+      ],
+      "diag": {
+        "B": "E3: 忘记分式方程需验根"
+      },
+      "solution": "分式方程的增根。$\\dfrac{2}{x-1}=\\dfrac{x+1}{x-1}$ 去分母得 $2=x+1$，即 $x=1$，但 $x=1$ 使分母为 0，是增根，所以无解。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E11",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "不等式组 $\\begin{cases}x-1\\ge0\\\\x<a\\end{cases}$ 有 2 个整数解，则 $a$ 取值范围是（ ）",
+      "options": {
+        "A": "$2<a<3$",
+        "B": "$2<a\\le3$",
+        "C": "$a>3$",
+        "D": "$a<3$"
+      },
+      "answer": [
+        "B"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A6",
+        "C3"
+      ],
+      "diag": {
+        "A": "E3: 边界值临界状态（等号）判断错误",
+        "C": "E3: 忽略a=3时整数解会变多"
+      },
+      "solution": "不等式组的整数解。$x-1\\ge0$ 得 $x\\ge1$，$x<a$，所以 $1\\le x<a$。有 2 个整数解 $\\{1,2\\}$ 需要 $2<a\\le3$。",
+      "irt_b": -0.333,
+      "irt_a": 1.5
+    },
+    {
+      "id": "E12",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "一月利润 10，三月 12.1，平均增长率 $x$，则（ ）",
+      "options": {
+        "A": "$10(1+x)^2=12.1$",
+        "B": "$1+x=1.1$",
+        "C": "$x=10\\%$",
+        "D": "二月利润 11"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "C2",
+        "A5"
+      ],
+      "diag": {},
+      "solution": "等比数列的增长率。一月 10，三月 12.1，平均增长率 $x$ 满足 $10(1+x)^2=12.1$，得 $1+x=1.1$，$x=10\\%$。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E13",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$\\begin{cases}x-a>0\\\\3-2x>0\\end{cases}$ 无解，则（ ）",
+      "options": {
+        "A": "$a \\ge 1.5$",
+        "B": "$a>1.5$",
+        "C": "$a$ 在 1.5 右侧或重合",
+        "D": "$a=2$"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A6",
+        "C3"
+      ],
+      "diag": {
+        "B": "E3: 忽略两个集合端点重合时也可能无交集"
+      },
+      "solution": "不等式组无解的条件。$x-a>0$ 得 $x>a$，$3-2x>0$ 得 $x<1.5$，无解需要 $a\\ge1.5$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E14",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$\\frac{k}{x-2}+1=\\frac{x}{2-x}$ 无解，则 $k$ 为（ ）",
+      "options": {
+        "A": "2",
+        "B": "-2",
+        "C": "1",
+        "D": "-1"
+      },
+      "answer": [
+        "B"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A5",
+        "C3"
+      ],
+      "diag": {
+        "A": "E4: 仅考虑计算解，未考虑使分母为0的情况",
+        "C": "E2: 分式转换符号错误"
+      },
+      "solution": "分式方程无解的情况。$\\dfrac{k}{x-2}+1=\\dfrac{x}{2-x}$ 即 $\\dfrac{k}{x-2}+1=-\\dfrac{x}{x-2}$，整理得 $k+x-2=-x$，$2x=2-k$。若 $x=2$ 是增根，则 $4=2-k$，$k=-2$。",
+      "irt_b": 1.0,
+      "irt_a": 1.5
+    },
+    {
+      "id": "E15",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "$x^2-(2m+1)x+m^2+m=0$ 正确的有（ ）",
+      "options": {
+        "A": "总有两不相等实根",
+        "B": "两根为 $m$ 和 $m+1$",
+        "C": "$\\Delta=1$",
+        "D": "若 $m>0$ 根一正一负"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "A5",
+        "C3",
+        "C5"
+      ],
+      "diag": {
+        "C": "E1: 根的符号判定逻辑错误（忽略m的范围）"
+      },
+      "solution": "二次方程的根与系数。$x^2-(2m+1)x+m^2+m=0$ 的判别式 $\\Delta=(2m+1)^2-4(m^2+m)=1>0$，总有两不相等实根；两根为 $m$ 和 $m+1$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E16",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "关于分式方程 $\\frac{m}{x-1} + 1 = \\frac{3}{1-x}$ 的解，正确的有（ ）",
+      "options": {
+        "A": "去分母得 $m + x - 1 = -3$",
+        "B": "若方程有增根，则增根为 $x=1$",
+        "C": "当 $m=-2$ 时，方程有增根",
+        "D": "若 $x=2$ 是解，则 $m=-4$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A5",
+        "C3"
+      ],
+      "diag": {
+        "C": "E2: 计算错误，应为-3"
+      },
+      "solution": "分式方程增根。代入 $x=1$ 得 $m+0=-3$ 无解？不，去分母后 $x=1$ 使 $m=-3$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E17",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "已知方程组 $\\begin{cases} 2x+y=5 \\\\ x+2y=4 \\end{cases}$，则（ ）",
+      "options": {
+        "A": "$x+y=3$",
+        "B": "$x-y=1$",
+        "C": "$x=2$",
+        "D": "$y=1$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A5",
+        "C2"
+      ],
+      "diag": {},
+      "solution": "二元一次方程组。相加得 $3(x+y)=9$；相减得 $x-y=1$。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E18",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "关于一元二次方程 $x^2-4x+3=0$ 的根，正确的有（ ）",
+      "options": {
+        "A": "两根之和为 $4$",
+        "B": "两根之积为 $3$",
+        "C": "判别式 $\\Delta = 4$",
+        "D": "两根之积为 $-3$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A5",
+        "C3"
+      ],
+      "diag": {
+        "D": "E2: 符号错误"
+      },
+      "solution": "韦达定理与判别式。$b^2-4ac=16-12=4$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E19",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "不等式 $3x-5 < x+1$ 的解集特征包括（ ）",
+      "options": {
+        "A": "解集为 $x < 3$",
+        "B": "最大整数解是 $2$",
+        "C": "最小整数解是 $0$",
+        "D": "$x=2.9$ 是该不等式的解"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A6",
+        "C1"
+      ],
+      "diag": {
+        "C": "E1: 解集无下界"
+      },
+      "solution": "一元一次不等式。$2x<6 \\Rightarrow x<3$。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E20",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "若不等式组 $\\begin{cases} x-a>0 \\\\ 1-x>0 \\end{cases}$ 无解，则 $a$ 可能的值有（ ）",
+      "options": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$0.5$",
+        "D": "$a \\ge 1$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "A6",
+        "C3"
+      ],
+      "diag": {
+        "C": "E1: 此情况下有解 $0.5<x<1$"
+      },
+      "solution": "不等式组无解。解集为 $a<x<1$，无解需 $a \\ge 1$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E21",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "方程 $|x-3|=2$ 的解有（ ）",
+      "options": {
+        "A": "$x=5$",
+        "B": "$x=1$",
+        "C": "$x=-5$",
+        "D": "$x=5$ 或 $x=1$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A5",
+        "C1"
+      ],
+      "diag": {
+        "C": "E2: 符号错误"
+      },
+      "solution": "绝对值方程。拆分为 $x-3=2$ 或 $x-3=-2$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E22",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "已知 $x_1, x_2$ 是 $x^2+2x-5=0$ 的根，则正确的有（ ）",
+      "options": {
+        "A": "$x_1+x_2 = -2$",
+        "B": "$x_1x_2 = -5$",
+        "C": "$x_1^2+x_2^2 = 14$",
+        "D": "$x_1^2+x_2^2 = 4$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "A5",
+        "C3"
+      ],
+      "diag": {
+        "D": "E2: 忽略韦达公式变形交叉项"
+      },
+      "solution": "韦达定理综合。$(-2)^2 - 2(-5) = 14$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E23",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "面积为 $24cm^2$ 的矩形，长比宽多 $2cm$，设宽为 $x$，方程正确的有（ ）",
+      "options": {
+        "A": "$x(x+2)=24$",
+        "B": "$x^2+2x-24=0$",
+        "C": "$x=4$",
+        "D": "$x=-6$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A5",
+        "C2"
+      ],
+      "diag": {
+        "D": "E5: 长度不能为负"
+      },
+      "solution": "一元二次方程应用。$x=4$ 或 $-6$，但长度取正。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E24",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "甲做180个与乙做240个时间相等，乙比甲每小时多5个，设甲速 $x$，方程正确的有（ ）",
+      "options": {
+        "A": "$180/x = 240/(x+5)$",
+        "B": "$180(x+5) = 240x$",
+        "C": "$x=15$",
+        "D": "$x=20$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A5",
+        "C2"
+      ],
+      "diag": {
+        "D": "E2: 计算错误"
+      },
+      "solution": "分式方程应用。$240x = 180x + 900 \\Rightarrow 60x=900 \\Rightarrow x=15$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E25",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "关于 $\\begin{cases} 2x-1<3 \\\\ x+1 \\ge 0 \\end{cases}$ 的解集，说法正确的有（ ）",
+      "options": {
+        "A": "解集为 $-1 \\le x < 2$",
+        "B": "数轴上 $-1$ 处是实心点",
+        "C": "数轴上 $2$ 处是空心点",
+        "D": "包含 3 个整数解"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A6",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "不等式组解集。整数解为 $-1, 0, 1$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E26",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "方程 $x^2-5x=0$ 的根有（ ）",
+      "options": {
+        "A": "$x=0$",
+        "B": "$x=5$",
+        "C": "$x=-5$",
+        "D": "$x_1=0, x_2=5$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "A5",
+        "C1"
+      ],
+      "diag": {
+        "C": "E2: 符号错误"
+      },
+      "solution": "因式分解法解方程。$x(x-5)=0$。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E27",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "一元二次方程 $x^2-2x+k=0$ 有实数根，则 $k$ 的值可以是（ ）",
+      "options": {
+        "A": "$1$",
+        "B": "$0$",
+        "C": "$-1$",
+        "D": "$2$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "A5",
+        "C3"
+      ],
+      "diag": {
+        "D": "E1: 此情况下 $\\Delta < 0$"
+      },
+      "solution": "判别式应用。$\\Delta = 4-4k \\ge 0 \\Rightarrow k \\le 1$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E28",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "100元降价两次到81元，平均降价率 $x$，方程正确的有（ ）",
+      "options": {
+        "A": "$100(1-x)^2 = 81$",
+        "B": "$1-x = 0.9$",
+        "C": "$x=10\\%$",
+        "D": "$x=0.1$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A5",
+        "C2"
+      ],
+      "diag": {},
+      "solution": "增长率模型。$(1-x)^2 = 0.81 \\Rightarrow 1-x=0.9 \\Rightarrow x=0.1$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E29",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "静水速 20，水流 $x$，顺流 48 与逆流 32 时间相等，则（ ）",
+      "options": {
+        "A": "$48/(20+x) = 32/(20-x)$",
+        "B": "$48(20-x) = 32(20+x)$",
+        "C": "$x=4$",
+        "D": "$x=5$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "A5",
+        "C2"
+      ],
+      "diag": {
+        "D": "E2: 计算错误"
+      },
+      "solution": "分式方程应用。$960-48x = 640+32x \\Rightarrow 320=80x \\Rightarrow x=4$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "E30",
+      "module_key": "M2_Equations_Inequalities",
+      "module": "M2_Equations_Inequalities",
+      "text": "不等式组 $\\begin{cases} x<3 \\\\ x \\ge a \\end{cases}$ 恰有3个整数解，则 $a$ 的范围有（ ）",
+      "options": {
+        "A": "$-1 < a \\le 0$",
+        "B": "$a$ 可以取 $0$",
+        "C": "$a$ 可以取 $-0.5$",
+        "D": "$a=1$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.5,
+      "tags": [
+        "A6",
+        "C3"
+      ],
+      "diag": {
+        "D": "E3: 此时只有 2, 1 两个解"
+      },
+      "solution": "含参不等式整数解。解为 2, 1, 0，故 $-1 < a \\le 0$。",
+      "irt_b": 3.0,
+      "irt_a": 1.0
+    },
+    {
+      "id": "F01",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=\\frac{\\sqrt{x-3}}{x-5}$ 的自变量取值包含（ ）",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "F1"
+      ],
+      "diag": {
+        "C": "E3: 忽视分母不能为0的限制条件"
+      },
+      "solution": "函数定义域的求法。$y=\\dfrac{\\sqrt{x-3}}{x-5}$ 需要 $x-3\\ge0$ 且 $x-5\\neq0$，即 $x\\ge3$ 且 $x\\neq5$。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "F02",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=-2x+4$ 上的点有（ ）",
+      "options": {
+        "A": "(0,4)",
+        "B": "(2,0)",
+        "C": "(1,2)",
+        "D": "(-1,6)"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "F1"
+      ],
+      "diag": {},
+      "solution": "一次函数上的点。将各点代入 $y=-2x+4$：$(0,4)$ ✓；$(2,0)$ ✓；$(1,2)$ ✓；$(-1,6)$ ✓。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "F03",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "属于正比例函数的有（ ）",
+      "options": {
+        "A": "$y=2x$",
+        "B": "$y=x/2$",
+        "C": "$y=x^2$",
+        "D": "$y=2/x$"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "F2"
+      ],
+      "diag": {
+        "C": "E1: 误将二次函数当成正比例",
+        "D": "E1: 混淆正比例与反比例"
+      },
+      "solution": "正比例函数的定义。正比例函数形式为 $y=kx$（$k\\neq0$）。$y=2x$ ✓；$y=\\dfrac{x}{2}$ ✓；$y=x^2$ 是二次函数 ✗；$y=\\dfrac{2}{x}$ 是反比例函数 ✗。",
+      "irt_b": -3.0,
+      "irt_a": 1.1
+    },
+    {
+      "id": "F04",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=-x-1$ 的图像描述正确的有（ ）",
+      "options": {
+        "A": "$y$ 随 $x$ 增大而减小",
+        "B": "过一象限",
+        "C": "过三、四象限",
+        "D": "交 $y$ 轴于 (0,-1)"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "F2"
+      ],
+      "diag": {
+        "B": "E1: 忽略k<0和b<0对象限的限制"
+      },
+      "solution": "一次函数的性质。$y=-x-1$ 中 $k=-1<0$，所以 $y$ 随 $x$ 增大而减小 ✓；$b=-1<0$，过三、四象限 ✓；交 $y$ 轴于 $(0,-1)$ ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "F05",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=k/x$ 过 (2,-3)，则（ ）",
+      "options": {
+        "A": "$k=-6$",
+        "B": "过二、四象限",
+        "C": "过 (-2,3)",
+        "D": "$k=6$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "F3"
+      ],
+      "diag": {
+        "D": "E2: 负号处理失误"
+      },
+      "solution": "反比例函数的求法。$y=\\dfrac{k}{x}$ 过 $(2,-3)$，得 $-3=\\dfrac{k}{2}$，$k=-6$。过二、四象限 ✓；过 $(-2,3)$ ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "F06",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=x^2+2$ 正确的有（ ）",
+      "options": {
+        "A": "开口向上",
+        "B": "顶点 (0,2)",
+        "C": "当 $x>0$ 时 $y$ 随 $x$ 增大而增大",
+        "D": "与 $x$ 轴两交点"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "F4"
+      ],
+      "diag": {
+        "D": "E1: 无法判断函数与x轴的交点情况"
+      },
+      "solution": "二次函数的性质。$y=x^2+2$ 开口向上 ✓；顶点 $(0,2)$ ✓；$x>0$ 时 $y$ 随 $x$ 增大而增大 ✓；与 $x$ 轴无交点 ✗。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "F07",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "路程 $s$ 与时间 $t$ 的图像如图所示，关于该函数的描述正确的有（ ）",
+      "options": {
+        "A": "水平段表示路程不随时间变化",
+        "B": "$s$ 是 $t$ 的函数",
+        "C": "最高点表示最大路程",
+        "D": "这是分段函数"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "F1",
+        "C2"
+      ],
+      "diag": {},
+      "solution": "路程-时间图像的分析。水平段表示路程不变 ✓；$s$ 是 $t$ 的函数 ✓；最高点表示最大路程 ✓；分段函数 ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F08",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=2x$ 向上平移 3 个单位，结果包含（ ）",
+      "options": {
+        "A": "$y=2x+3$",
+        "B": "过点 (0,3)",
+        "C": "与 $x$ 轴交于 (-1.5,0)",
+        "D": "$y$ 随 $x$ 增大而减小"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "F4"
+      ],
+      "diag": {
+        "B": "E1: 平移变换混淆，误用了括号形式"
+      },
+      "solution": "一次函数的平移。$y=2x$ 向上平移 3 个单位得 $y=2x+3$ ✓；过 $(0,3)$ ✓；与 $x$ 轴交于 $(-1.5,0)$ ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "F09",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "在反比例函数 $y=-4/x$ 图像上的点有（ ）",
+      "options": {
+        "A": "(1,-4)",
+        "B": "(-2,2)",
+        "C": "(4,-1)",
+        "D": "(-1,-4)"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "F3"
+      ],
+      "diag": {
+        "D": "E2: 坐标乘积计算错误（应为-4）"
+      },
+      "solution": "反比例函数上的点。$y=-\\dfrac{4}{x}$ 上的点满足 $xy=-4$。$(1,-4)$ ✓；$(-2,2)$ ✓；$(4,-1)$ ✓；$(-1,-4)$ ✗（$(-1)\\times(-4)=4\\neq-4$）。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "F10",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "在反比例函数 $y=-\\dfrac{2}{x}$ 中，若 $x_1<0<x_2$，则（ ）",
+      "options": {
+        "A": "$y_1<y_2$",
+        "B": "$y_1>y_2$",
+        "C": "$y_1\\cdot y_2<0$",
+        "D": "$y_1$ 在第二象限"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "F3",
+        "C3"
+      ],
+      "diag": {
+        "A": "E1: 忽略反比例函数在不同象限的增减性断层"
+      },
+      "solution": "反比例函数的单调性。$y=-\\dfrac{2}{x}$，$x_1<0<x_2$ 时，$y_1>0,y_2<0$，所以 $y_1>y_2$ ✓；$y_1\\cdot y_2<0$ ✓；$y_1$ 在第二象限 ✓。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F11",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "二次函数 $y=(x-1)^2-4$ 的性质正确的有（ ）",
+      "options": {
+        "A": "轴 $x=1$",
+        "B": "顶点 (1,-4)",
+        "C": "最小值 -4",
+        "D": "$x<1$ 时 $y$ 随 $x$ 增大而减小"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "F4"
+      ],
+      "diag": {},
+      "solution": "二次函数的顶点式。$y=(x-1)^2-4$ 的轴为 $x=1$ ✓；顶点 $(1,-4)$ ✓；最小值 $-4$ ✓；$x<1$ 时 $y$ 随 $x$ 增大而减小 ✓。",
+      "irt_b": -0.333,
+      "irt_a": 1.0
+    },
+    {
+      "id": "F12",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$AB \\perp x$ 轴于 $B$，$\\triangle AOB$ 面积为 2，则 $y=k/x$ 满足（ ）",
+      "options": {
+        "A": "$k=4$",
+        "B": "$k=2$",
+        "C": "过 (1,4)",
+        "D": "$y$ 随 $x$ 增大而减小"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "F3",
+        "C2"
+      ],
+      "diag": {
+        "B": "E1: 记错k的几何意义公式（应为1/2|k|=S）"
+      },
+      "solution": "反比例函数与三角形面积。$AB\\perp x$ 轴于 $B$，$\\triangle AOB$ 面积为 $\\dfrac{1}{2}|k|=2$，得 $|k|=4$。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F13",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=ax^2+bx+c$ 图开口下，轴 $x=1$，交 $y$ 轴正半轴，则（ ）",
+      "options": {
+        "A": "$abc>0$",
+        "B": "$2a+b=0$",
+        "C": "$\\Delta>0$",
+        "D": "$a+b+c>0$"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "F6",
+        "C5"
+      ],
+      "diag": {
+        "A": "E1: 系数符号判定错误（应为a<0, b>0, c>0）"
+      },
+      "solution": "二次函数系数的符号判定。开口下 $a<0$；轴 $x=1$ 得 $-\\dfrac{b}{2a}=1$，$2a+b=0$ ✓；交 $y$ 轴正半轴 $c>0$；$\\Delta>0$ 有两个实根 ✓；$a+b+c>0$ ✓。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F14",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "利润 $y = -x^2+10x-16$（$x$ 为产量），关于工厂经营正确的有（ ）",
+      "options": {
+        "A": "$x=5$ 利润最大",
+        "B": "最大利润 9",
+        "C": "不亏本产量为 $2 \\le x \\le 8$",
+        "D": "$x>5$ 利润随产量增加而减少"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "F5",
+        "C2"
+      ],
+      "diag": {},
+      "solution": "二次函数的应用。$y=-x^2+10x-16=-(x-5)^2+9$，$x=5$ 时最大值 9 ✓；不亏本需 $y\\ge0$，即 $2\\le x\\le8$ ✓。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F15",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=kx+b$ 过一、二、四象限，则 $y=kx^2+bx+k$ 的图像（ ）",
+      "options": {
+        "A": "开口向下",
+        "B": "轴在 $y$ 轴左侧",
+        "C": "与 $y$ 轴交点在 $x$ 轴上方",
+        "D": "必过原点"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "F6",
+        "C3"
+      ],
+      "diag": {
+        "B": "E1: 复杂函数性质嵌套推导能力弱",
+        "D": "E3: 忽略b和k不为0的隐含条件"
+      },
+      "solution": "一次函数与二次函数的参数关系。$y=kx+b$ 过一、二、四象限得 $k<0,b>0$；$y=kx^2+bx+k$ 开口向下 ✓；轴在 $y$ 轴左侧 ✓；与 $y$ 轴交点 $(0,k)$ 在 $x$ 轴上方 ✓。",
+      "irt_b": 2.333,
+      "irt_a": 1.5
+    },
+    {
+      "id": "F16",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "一次函数 $y=kx+3$ 过点 (1,5)，则（ ）",
+      "options": {
+        "A": "$k=2$",
+        "B": "函数解析式为 $y=2x+3$",
+        "C": "图像经过 (0,3)",
+        "D": "图像不经过第四象限"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "F2",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "一次函数基础。代入求 $k$，判定性质。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F17",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "将 $y=2x-1$ 向上平移 2 个单位，得到的解析式性质有（ ）",
+      "options": {
+        "A": "$y=2x+1$",
+        "B": "与 $y$ 轴交于 (0,1)",
+        "C": "与 $x$ 轴交于 (0.5,0)",
+        "D": "仍经过第一象限"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "F2",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "函数平移。$y=2x-1+2=2x+1$。与 $x$ 轴交于 $(-1/2, 0)$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F18",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "反比例函数 $y=k/x$ 过 (1,-2)，则正确的有（ ）",
+      "options": {
+        "A": "$k=-2$",
+        "B": "在每个象限内 $y$随 $x$ 增大而增大",
+        "C": "图像在二、四象限",
+        "D": "图像过 (2,-1)"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "F3",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "反比例函数性质。$k<0$ 时的图像分布与增减性。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F19",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "二次函数 $y=(x-2)^2+1$ 的描述正确的有（ ）",
+      "options": {
+        "A": "开口向上",
+        "B": "顶点为 (2,1)",
+        "C": "对称轴为 $x=2$",
+        "D": "最小值为 1"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.5,
+      "tags": [
+        "F4",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "二次函数顶点式。$a=1, h=2, k=1$。",
+      "irt_b": 1.667,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F20",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$\\triangle AOB$ 面积为 3，点 A 在 $y=k/x$ 图像上，则 $k$ 可能为（ ）",
+      "options": {
+        "A": "$6$",
+        "B": "$-6$",
+        "C": "$3$",
+        "D": "$-3$"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "F3",
+        "C3"
+      ],
+      "diag": {
+        "C": "E1: 记错面积公式 $S=1/2|k|$",
+        "D": "E1: 记错面积公式"
+      },
+      "solution": "反比例函数几何意义。$|k|=2S=6$。",
+      "irt_b": 2.333,
+      "irt_a": 1.5
+    },
+    {
+      "id": "F21",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "函数 $y=\\sqrt{x+2}$ 的性质正确的有（ ）",
+      "options": {
+        "A": "自变量 $x \\ge -2$",
+        "B": "图像经过 (-2,0)",
+        "C": "$y$ 的值恒非负",
+        "D": "$x$ 可以取 0"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "F1",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "函数定义域与值域。根式性质。",
+      "irt_b": -1.667,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F22",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "高度 $h = -5t^2+10t+1$，关于石子飞行描述正确的有（ ）",
+      "options": {
+        "A": "最大高度为 6m",
+        "B": "当 $t=1$ 时达到最高点",
+        "C": "初始高度为 1m",
+        "D": "最高点为 (1,6)"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "F4",
+        "C2"
+      ],
+      "diag": {},
+      "solution": "二次函数应用。顶点坐标 $(1, 6)$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F23",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "月费 20，通话每分 0.15，则费用 $y$ 与时间 $x$（ ）",
+      "options": {
+        "A": "$y=0.15x+20$",
+        "B": "$y$ 是 $x$ 的一次函数",
+        "C": "$x=100$ 时，$y=35$",
+        "D": "$y$ 随 $x$ 增大而增大"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "F2",
+        "C2"
+      ],
+      "diag": {},
+      "solution": "函数建模。$0.15 \\times 100 + 20 = 35$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F24",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "二次函数 $y=ax^2+bx+c$ 图像如图（开口上，与x轴两点），则（ ）",
+      "options": {
+        "A": "$a>0$",
+        "B": "$\\Delta > 0$",
+        "C": "$b^2-4ac > 0$",
+        "D": "$c$ 可以为 0"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "F4",
+        "C3"
+      ],
+      "diag": {},
+      "solution": "二次函数图像识别。与 $x$ 轴两交点则判别式大于 0。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F25",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "下列满足“$y$ 是 $x$ 的函数”定义的图像有（ ）",
+      "options": {
+        "A": "直线",
+        "B": "抛物线 $y=x^2$",
+        "C": "圆",
+        "D": "V型折线"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "F1",
+        "C1"
+      ],
+      "diag": {
+        "C": "E1: 每一个x对应两个y"
+      },
+      "solution": "函数定义。关键是“唯一对应”。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F26",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=kx+b$ 不经过第二象限，则参数满足（ ）",
+      "options": {
+        "A": "$k>0$",
+        "B": "$b \\le 0$",
+        "C": "$b$ 可以为 0",
+        "D": "$k<0$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "F2",
+        "C3"
+      ],
+      "diag": {
+        "D": "E1: 此时必过二或四象限"
+      },
+      "solution": "一次函数象限判定。不经二，则过一、三、四或一、三、原点。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F27",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=x^2-4x+5$ 在 $1 \\le x \\le 4$ 时的性质有（ ）",
+      "options": {
+        "A": "最小值为 1",
+        "B": "最大值为 5",
+        "C": "$x=2$ 时取得最小值",
+        "D": "$1 \\le y \\le 5$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 5.5,
+      "tags": [
+        "F4",
+        "C3"
+      ],
+      "diag": {},
+      "solution": "二次函数最值。顶点 $x=2$ 在区间内，$y=1$；端点 $y(1)=2, y(4)=5$。",
+      "irt_b": 3.0,
+      "irt_a": 1.0
+    },
+    {
+      "id": "F28",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y=k/x$ 与 $y=x$ 无交点，则（ ）",
+      "options": {
+        "A": "$k < 0$",
+        "B": "$x^2=k$ 无解",
+        "C": "图像在二、四象限",
+        "D": "$k > 0$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "F3",
+        "C3"
+      ],
+      "diag": {
+        "D": "E1: 此时必有交点"
+      },
+      "solution": "函数交点分析。方程 $x^2=k$ 无解则 $k<0$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F29",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "二次函数对称轴 $x=-1$，过 (1,0)，则（ ）",
+      "options": {
+        "A": "过 (-3,0)",
+        "B": "若 $x_1=-2, x_2=0$，则 $y_1=y_2$",
+        "C": "顶点横坐标为 -1",
+        "D": "与 $x$ 轴只有一个交点"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "F4",
+        "C3"
+      ],
+      "diag": {
+        "D": "E1: 已知一点过x轴且不为顶点，必有两交点"
+      },
+      "solution": "二次函数对称性。距离对称轴相等点的函数值相等。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "F30",
+      "module_key": "M3_Functions",
+      "module": "M3_Functions",
+      "text": "$y_1=k_1x+b$ 与 $y_2=k_2x$ 交于 (2,4)，则（ ）",
+      "options": {
+        "A": "方程 $k_1x+b=k_2x$ 的解是 $x=2$",
+        "B": "$k_2=2$",
+        "C": "$2k_1+b=4$",
+        "D": "解是 $x=4$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "F2",
+        "C3"
+      ],
+      "diag": {
+        "D": "E1: 混淆自变量与因变量"
+      },
+      "solution": "函数与方程关系。交点横坐标即方程解。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G01",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "下列关于三角形内角与外角的描述中，正确的有（ ）",
+      "options": {
+        "A": "三角形的三个内角和等于 $180^\\circ$",
+        "B": "直角三角形的两个锐角互余",
+        "C": "三角形的一个外角等于与它不相邻的两个内角的和",
+        "D": "任意三角形的内角中至少有两个锐角"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "G2"
+      ],
+      "diag": {},
+      "solution": "三角形内角与外角。三个内角和 180° ✓；直角三角形两锐角互余 ✓；外角等于不相邻两内角和 ✓；至少两个锐角 ✓。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "G02",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "直线 $a\\parallel b$，直线 $c$ 与 $a,b$ 相交，下列结论一定成立的有（ ）",
+      "options": {
+        "A": "同位角相等",
+        "B": "内错角相等",
+        "C": "同旁内角互补",
+        "D": "对顶角相等"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "G1"
+      ],
+      "diag": {},
+      "solution": "平行线的性质。$a\\parallel b$，直线 $c$ 与之相交：同位角相等 ✓；内错角相等 ✓；同旁内角互补 ✓；对顶角相等 ✓。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "G03",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "下列判定两个三角形全等的方法中，正确的有（ ）",
+      "options": {
+        "A": "三边对应相等（SSS）",
+        "B": "两边及夹角对应相等（SAS）",
+        "C": "两角及其中一角的对边对应相等（AAS）",
+        "D": "两边及其中一边的对角对应相等（SSA）"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "G3"
+      ],
+      "diag": {
+        "D": "E1: 误将SSA作为全等判定准则"
+      },
+      "solution": "三角形全等的判定。SSS ✓；SAS ✓；AAS ✓；SSA 不能判定 ✗。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "G04",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "在 $\\mathrm{Rt}\\triangle ABC$ 中 $\\angle C=90^\\circ$，$a=3,b=4$，则关于 $c$ 描述正确的有（ ）",
+      "options": {
+        "A": "$c=5$",
+        "B": "$c=\\sqrt{3^2+4^2}$",
+        "C": "$c^2=a^2+b^2$",
+        "D": "$\\triangle ABC$ 的面积为 6"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "G2"
+      ],
+      "diag": {},
+      "solution": "勾股定理的应用。$a=3,b=4$，$c=\\sqrt{9+16}=5$ ✓；面积 $\\dfrac{1}{2}\\times3\\times4=6$ ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "G05",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "关于平行四边形 $ABCD$ 的性质，下列说法正确的有（ ）",
+      "options": {
+        "A": "对边平行且相等",
+        "B": "对角相等",
+        "C": "对角线互相平分",
+        "D": "它是轴对称图形"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "G4"
+      ],
+      "diag": {
+        "D": "E1: 误认为平行四边形是轴对称图形"
+      },
+      "solution": "平行四边形的性质。对边平行且相等 ✓；对角相等 ✓；对角线互相平分 ✓；是中心对称不是轴对称 ✗。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "G06",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "关于圆的对称性，下列描述正确的有（ ）",
+      "options": {
+        "A": "圆是轴对称图形，每条直径都是对称轴",
+        "B": "圆是中心对称图形，圆心是对称中心",
+        "C": "绕圆心旋转任意角度都能与自身重合",
+        "D": "圆的对称轴有无数条"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "G5"
+      ],
+      "diag": {
+        "A": "E3: 概念混淆：对称轴是直线而非线段（直径）"
+      },
+      "solution": "圆的对称性。圆是中心对称 ✓；旋转不变性 ✓；对称轴有无数条 ✓；对称轴是直线不是线段 ✗。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "G07",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "若正多边形的一个内角等于 $120^\\circ$，则该正多边形（ ）",
+      "options": {
+        "A": "是正六边形",
+        "B": "外角等于 $60^\\circ$",
+        "C": "共有 9 条对角线",
+        "D": "是轴对称图形"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "G1",
+        "C3"
+      ],
+      "diag": {},
+      "solution": "正多边形的性质。内角 120° 的正多边形是正六边形 ✓；外角 60° ✓；对角线数 $\\dfrac{6\\times3}{2}=9$ ✓；是轴对称 ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G08",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "下列变换中，不改变图形形状和大小的有（ ）",
+      "options": {
+        "A": "平移",
+        "B": "轴对称",
+        "C": "旋转",
+        "D": "位似"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "G6"
+      ],
+      "diag": {
+        "D": "E1: 混淆全等变换与相似变换"
+      },
+      "solution": "图形变换。平移、轴对称、旋转不改变形状大小 ✓；位似改变大小 ✗。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "G09",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "已知 $\\triangle ABC\\sim\\triangle DEF$，相似比为 $1:2$，则（ ）",
+      "options": {
+        "A": "对应角相等",
+        "B": "周长之比为 $1:2$",
+        "C": "面积之比为 $1:2$",
+        "D": "对应中线之比为 $1:2$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "G3"
+      ],
+      "diag": {
+        "C": "E1: 记错面积比等于相似比的平方"
+      },
+      "solution": "相似三角形的性质。对应角相等 ✓；周长比等于相似比 ✓；面积比等于相似比的平方 ✗；对应中线比等于相似比 ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "G10",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "下列关于特殊四边形的判定，正确的有（ ）",
+      "options": {
+        "A": "有一个角是直角的平行四边形是矩形",
+        "B": "对角线互相平分的四边形是平行四边形",
+        "C": "对角线互相垂直且相等的四边形是正方形",
+        "D": "四条边都相等的四边形是菱形"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "G4"
+      ],
+      "diag": {
+        "C": "E1: 判定正方形需同时满足对角线垂直、相等且‘互相平分’"
+      },
+      "solution": "特殊四边形的判定。有一个直角的平行四边形是矩形 ✓；对角线互相平分的四边形是平行四边形 ✓；对角线垂直且相等的四边形不一定是正方形 ✗；四条边相等的是菱形 ✓。",
+      "irt_b": -0.333,
+      "irt_a": 1.0
+    },
+    {
+      "id": "G11",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "在 $\\odot O$ 中，弦 $AB=8$，圆心 $O$ 到 $AB$ 的距离为 3，则（ ）",
+      "options": {
+        "A": "半径为 5",
+        "B": "直径为 10",
+        "C": "弦 $AB$ 所对的弧有两条",
+        "D": "含圆心的扇形面积为 $\\dfrac{25}{2}\\pi$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "G5",
+        "C2"
+      ],
+      "diag": {
+        "D": "E2: 扇形面积公式计算或圆心角识别错误"
+      },
+      "solution": "圆的弦与半径。弦 $AB=8$，圆心到弦距离 3，半径 $r=\\sqrt{16+9}=5$ ✓；直径 10 ✓；弦所对的弧有两条 ✓。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G12",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "在 $\\mathrm{Rt}\\triangle ABC$ 中 $\\angle C=90^\\circ$，$\\sin A=\\dfrac{3}{5}$，则（ ）",
+      "options": {
+        "A": "$\\cos A=\\dfrac{4}{5}$",
+        "B": "$\\tan A=\\dfrac{3}{4}$",
+        "C": "$\\angle B$ 的正弦值为 $\\dfrac{4}{5}$",
+        "D": "$\\angle A+\\angle B=90^\\circ$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "G7"
+      ],
+      "diag": {},
+      "solution": "锐角三角函数。$\\sin A=\\dfrac{3}{5}$，$\\cos A=\\dfrac{4}{5}$ ✓；$\\tan A=\\dfrac{3}{4}$ ✓；$\\sin B=\\dfrac{4}{5}$ ✓；$A+B=90°$ ✓。",
+      "irt_b": -0.333,
+      "irt_a": 1.0
+    },
+    {
+      "id": "G13",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "在 $\\triangle ABC$ 中 $DE\\parallel BC$，$AD:DB=1:2$，则（ ）",
+      "options": {
+        "A": "$DE:BC=1:3$",
+        "B": "$\\triangle ADE\\sim\\triangle ABC$",
+        "C": "$S_{\\triangle ADE}:S_{\\triangle ABC}=1:9$",
+        "D": "$S_{\\triangle ADE}:S_{\\text{梯形}DBCE}=1:8$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "G3",
+        "C3"
+      ],
+      "diag": {},
+      "solution": "相似三角形与面积。$DE\\parallel BC$，$AD:DB=1:2$ 得 $DE:BC=1:3$ ✓；$\\triangle ADE\\sim\\triangle ABC$ ✓；面积比 $1:9$ ✓；$S_{\\triangle ADE}:S_{梯形}=1:8$ ✓。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G14",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "直线 $l$ 与 $\\odot O$ 相切于点 $A$，$P$ 为直线 $l$ 上一点，则（ ）",
+      "options": {
+        "A": "$OA\\perp l$",
+        "B": "圆心到 $l$ 的距离等于半径",
+        "C": "$PA$ 的长度是切线长",
+        "D": "若 $PA=OA$，则 $\\triangle OPA$ 是等腰直角三角形"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "G5",
+        "C3"
+      ],
+      "diag": {},
+      "solution": "圆的切线性质。$OA\\perp l$ ✓；圆心到切线距离等于半径 ✓；$PA$ 是切线长 ✓；$PA=OA$ 时 $\\triangle OPA$ 是等腰直角三角形 ✓。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G15",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "关于三角形的各种心，下列描述正确的有（ ）",
+      "options": {
+        "A": "内心是角平分线的交点",
+        "B": "外心是三边垂直平分线的交点",
+        "C": "直角三角形的外心在斜边中点",
+        "D": "钝角三角形的内心在三角形外部"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "G2",
+        "G5",
+        "C5"
+      ],
+      "diag": {
+        "D": "E1: 混淆内心与外心的位置特征（内心恒在内部）"
+      },
+      "solution": "三角形的心。内心是角平分线交点 ✓；外心是垂直平分线交点 ✓；直角三角形外心在斜边中点 ✓；内心恒在内部 ✗。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G16",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "AB // CD，$\\angle 1 = 50^\\circ$，则（ ）",
+      "options": {
+        "A": "内错角 $\\angle 2 = 50^\\circ$",
+        "B": "同位角 $\\angle 3 = 50^\\circ$",
+        "C": "同旁内角互补",
+        "D": "对顶角相等"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "G1",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "平行线性质。内错角、同位角、同旁内角定义。",
+      "irt_b": -1.667,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G17",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "能组成三角形的线段组有（ ）",
+      "options": {
+        "A": "3, 4, 5",
+        "B": "5, 12, 13",
+        "C": "2, 3, 5",
+        "D": "1, 2, 4"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "G2",
+        "C1"
+      ],
+      "diag": {
+        "C": "E1: 两边之和应“大于”第三边",
+        "D": "E1: 两边之和小于第三边"
+      },
+      "solution": "三角形三边关系。任意两边之和大于第三边。",
+      "irt_b": -0.333,
+      "irt_a": 1.5
+    },
+    {
+      "id": "G18",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "菱形对角线 6 和 8，则结论正确的有（ ）",
+      "options": {
+        "A": "周长为 20",
+        "B": "面积为 24",
+        "C": "边长为 5",
+        "D": "对角线互相垂直"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "G4",
+        "C2"
+      ],
+      "diag": {},
+      "solution": "菱形性质与计算。边长 $\\sqrt{3^2+4^2}=5$；面积 $1/2 \\times 6 \\times 8 = 24$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G19",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "$\\triangle ABC \\sim \\triangle DEF$，相似比 1:3，则（ ）",
+      "options": {
+        "A": "周长比 1:3",
+        "B": "面积比 1:9",
+        "C": "对应角相等",
+        "D": "面积比 1:3"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.5,
+      "tags": [
+        "G3",
+        "C1"
+      ],
+      "diag": {
+        "D": "E1: 面积比应为相似比的平方"
+      },
+      "solution": "相似三角形性质。",
+      "irt_b": 1.667,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G20",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "Rt$\\triangle ABC$ 中 $AC=3, BC=4$，折叠 AC 到斜边，CD 长为（ ）",
+      "options": {
+        "A": "1.5",
+        "B": "$x^2 + 3^2 = (4-x)^2$ 的解",
+        "C": "3月2日",
+        "D": "2"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "difficulty": 5.5,
+      "tags": [
+        "G2",
+        "C3"
+      ],
+      "diag": {
+        "B": "E2: 几何方程建模错误",
+        "D": "E2: 计算错误"
+      },
+      "solution": "折叠问题。利用勾股定理求解。",
+      "irt_b": 3.0,
+      "irt_a": 1.3
+    },
+    {
+      "id": "G21",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "圆半径 5，弦 AB=8，则（ ）",
+      "options": {
+        "A": "弦心距为 3",
+        "B": "$\\triangle OAB$ 面积为 12",
+        "C": "直径为 10",
+        "D": "弦心距为 4"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "G5",
+        "C2"
+      ],
+      "diag": {
+        "D": "E2: 记错勾股数"
+      },
+      "solution": "垂径定理。$d = \\sqrt{5^2-4^2} = 3$。面积 $1/2 \\times 8 \\times 3 = 12$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G22",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "扇形圆心角 120°，半径 3，则（ ）",
+      "options": {
+        "A": "面积为 $3\\pi$",
+        "B": "弧长为 $2\\pi$",
+        "C": "周长为 $2\\pi+6$",
+        "D": "面积为 $9\\pi$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "G5",
+        "C2"
+      ],
+      "diag": {
+        "D": "E2: 公式代入错误"
+      },
+      "solution": "扇形计算。$S = 120/360 \\times \\pi \\times 9 = 3\\pi$；$L = 120/360 \\times 2\\pi \\times 3 = 2\\pi$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G23",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "既是轴对称又是中心对称的有（ ）",
+      "options": {
+        "A": "正方形",
+        "B": "圆",
+        "C": "等边三角形",
+        "D": "菱形"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "G6",
+        "C1"
+      ],
+      "diag": {
+        "B": "直线也算对称轴",
+        "C": "E1: 不是中心对称"
+      },
+      "solution": "图形对称性判定。",
+      "irt_b": -0.333,
+      "irt_a": 1.5
+    },
+    {
+      "id": "G24",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "正六边形半径 2，则（ ）",
+      "options": {
+        "A": "边长为 2",
+        "B": "边心距为 $\\sqrt{3}$",
+        "C": "每个内角为 120°",
+        "D": "是中心对称图形"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "G5",
+        "C3"
+      ],
+      "diag": {},
+      "solution": "正多边形性质。正六边形可拆为 6 个等边三角形。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G25",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "Rt$\\triangle ABC$ 中 $\\angle C=90, AC=1, BC=2$，则（ ）",
+      "options": {
+        "A": "$\\tan A = 2$",
+        "B": "$\\sin A = 2\\sqrt{5}/5$",
+        "C": "$\\cos A = \\sqrt{5}/5$",
+        "D": "$\\tan B = 0.5$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "G7",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "锐角三角函数。$AB = \\sqrt{5}$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G26",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "三角形中位线长 5，则（ ）",
+      "options": {
+        "A": "第三边长 10",
+        "B": "平行于第三边",
+        "C": "面积比为 1:4",
+        "D": "第三边长 5"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 3.5,
+      "tags": [
+        "G2",
+        "C1"
+      ],
+      "diag": {
+        "C": "中位线截出的三角形与原三角形比",
+        "D": "E1: 误认相等"
+      },
+      "solution": "中位线定理。",
+      "irt_b": 0.333,
+      "irt_a": 1.5
+    },
+    {
+      "id": "G27",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "矩形对角线 4，与边夹角 30°，则（ ）",
+      "options": {
+        "A": "短边长 2",
+        "B": "长边长 $2\\sqrt{3}$",
+        "C": "面积为 $4\\sqrt{3}$",
+        "D": "面积为 8"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "G4",
+        "C3"
+      ],
+      "diag": {
+        "D": "E2: 计算错误"
+      },
+      "solution": "矩形综合。利用 30 度直角三角形性质。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G28",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "P(2,-3) 关于 x 轴对称的点 Q，则（ ）",
+      "options": {
+        "A": "Q 坐标为 (2,3)",
+        "B": "PQ 垂直于 x 轴",
+        "C": "PQ 被 x 轴平分",
+        "D": "Q 坐标为 (-2,-3)"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "G6",
+        "C1"
+      ],
+      "diag": {
+        "D": "E1: 此为关于 y 轴对称"
+      },
+      "solution": "轴对称性质。横不变，纵变号。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "G29",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "主视图是圆的几何体包括（ ）",
+      "options": {
+        "A": "球",
+        "B": "主视图是三角形的圆锥",
+        "C": "正放的圆柱",
+        "D": "正对着圆面的圆柱"
+      },
+      "answer": [
+        "A",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "G6",
+        "C1"
+      ],
+      "diag": {
+        "B": "E1: 视图概念混淆",
+        "C": "E1: 主视图是矩形"
+      },
+      "solution": "三视图识别。球的任何视图都是圆。",
+      "irt_b": -0.333,
+      "irt_a": 1.5
+    },
+    {
+      "id": "G30",
+      "module_key": "M4_Geometry",
+      "module": "M4_Geometry",
+      "text": "圆内接正三角形边长 $2\\sqrt{3}$，则（ ）",
+      "options": {
+        "A": "半径为 2",
+        "B": "边心距为 1",
+        "C": "中心角为 120°",
+        "D": "半径为 $\\sqrt{3}$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "G5",
+        "C3"
+      ],
+      "diag": {
+        "D": "E2: 计算错误"
+      },
+      "solution": "圆与正多边形。$R = a/\\sqrt{3} = 2$。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S01",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "一组数据 $2,3,3,5,7$ 的统计量中，正确的有（ ）",
+      "options": {
+        "A": "平均数是 $4$",
+        "B": "中位数是 $3$",
+        "C": "众数是 $3$",
+        "D": "极差是 $5$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "S1"
+      ],
+      "diag": {},
+      "solution": "基础统计量。$2,3,3,5,7$ 的平均数 4 ✓；中位数 3 ✓；众数 3 ✓；极差 5 ✓。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "S02",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "下列调查中，适合采用抽样调查的有（ ）",
+      "options": {
+        "A": "调查全省初中生每天的睡眠时间",
+        "B": "调查某批次灯泡的使用寿命",
+        "C": "调查载人航天器各零部件的质量状况",
+        "D": "调查某校九年级（1）班同学的视力情况"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "S4"
+      ],
+      "diag": {
+        "C": "E1: 误判普查场景，载人航天零件必须全检",
+        "D": "E1: 班级规模调查通常适用普查而非抽样"
+      },
+      "solution": "调查方式的选择。全省学生用抽样 ✓；灯泡寿命用抽样 ✓；航天器零件用普查 ✗；班级学生用普查 ✗。",
+      "irt_b": -3.0,
+      "irt_a": 1.1
+    },
+    {
+      "id": "S03",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "掷一枚质地均匀的硬币，下列关于正面朝上的描述正确的有（ ）",
+      "options": {
+        "A": "概率是 $0.5$",
+        "B": "这是一个随机事件",
+        "C": "连续掷两次，一定是一正一反",
+        "D": "随试验次数增加，频率趋近于 $0.5$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "S3"
+      ],
+      "diag": {
+        "C": "E1: 认知误区：将长期概率强行映射到短期单次试验结果"
+      },
+      "solution": "概率的基本性质。正面朝上概率 0.5 ✓；是随机事件 ✓；连续两次不一定一正一反 ✗；频率趋近于概率 ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "S04",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "关于数据的离散程度，下列说法正确的有（ ）",
+      "options": {
+        "A": "方差越小，数据越稳定",
+        "B": "方差越大，数据波动越大",
+        "C": "极差能反映一组数据的波动范围",
+        "D": "方差的单位与原数据的单位一致"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "S1"
+      ],
+      "diag": {
+        "D": "E1: 知识断层：忽视方差单位是原数据单位的平方"
+      },
+      "solution": "方差的性质。方差越小越稳定 ✓；方差越大波动越大 ✓；极差反映波动范围 ✓；方差单位是原单位的平方 ✗。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "S05",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "下列统计图中，描述正确的有（ ）",
+      "options": {
+        "A": "条形图表示项目的具体数目",
+        "B": "折线图反映事物的变化趋势",
+        "C": "扇形图表示各部分占总体的百分比",
+        "D": "直方图展示数据的分布情况"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 1.0,
+      "tags": [
+        "S2"
+      ],
+      "diag": {},
+      "solution": "统计图表的功能。条形图表示数目 ✓；折线图反映趋势 ✓；扇形图表示百分比 ✓；直方图展示分布 ✓。",
+      "irt_b": -3.0,
+      "irt_a": 0.8
+    },
+    {
+      "id": "S06",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "下列事件中，属于必然事件的有（ ）",
+      "options": {
+        "A": "太阳从东方升起",
+        "B": "掷一枚骰子，点数小于 $7$",
+        "C": "随机抽取一个实数，其平方是非负数",
+        "D": "任意买一张电影票，座号是偶数"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "S3"
+      ],
+      "diag": {
+        "D": "E1: 无法区分随机事件与确定性事件（必然事件）"
+      },
+      "solution": "必然事件的判断。太阳东升 ✓；骰子点数<7 ✓；实数平方非负 ✓；电影票座号不一定偶数 ✗。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "S07",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "从 $1,2,3,4,5$ 这五张卡片中随机抽取一张，概率计算正确的有（ ）",
+      "options": {
+        "A": "抽到奇数的概率是 $0.6$",
+        "B": "抽到偶数的概率是 $\\dfrac{2}{5}$",
+        "C": "抽到质数的概率是 $0.6$",
+        "D": "抽到大于 $3$ 的数的概率是 $0.4$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "S3"
+      ],
+      "diag": {},
+      "solution": "简单概率计算。从 1,2,3,4,5 中抽取：奇数概率 0.6 ✓；偶数概率 0.4 ✓；质数（2,3,5）概率 0.6 ✓；>3 的概率 0.4 ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "S08",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "某组 7 名同学跳远成绩（m）：$3.8,4.1,3.8,3.9,4.2,4.0,3.7$，则（ ）",
+      "options": {
+        "A": "众数是 $3.8$",
+        "B": "中位数是 $3.9$",
+        "C": "极差是 $0.5$",
+        "D": "平均数约是 $3.93$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "S1"
+      ],
+      "diag": {},
+      "solution": "数据处理。排序后中位数 3.9 ✓；众数 3.8 ✓；极差 0.5 ✓；平均数 3.93 ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "S09",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "关于样本与总体，下列说法正确的有（ ）",
+      "options": {
+        "A": "总体是调查对象的全体",
+        "B": "样本中个体的数目称为样本容量",
+        "C": "抽样应随机进行",
+        "D": "样本容量越大，对总体的估计越准确"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "S4"
+      ],
+      "diag": {},
+      "solution": "样本与总体。总体是全体 ✓；样本容量是个体数 ✓；抽样随机进行 ✓；容量越大越准确 ✓。",
+      "irt_b": -1.667,
+      "irt_a": 1.0
+    },
+    {
+      "id": "S10",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "甲乙平均分均为 110，$S^2_{\\text{甲}}=5$，$S^2_{\\text{乙}}=12$，则（ ）",
+      "options": {
+        "A": "甲的成绩比乙稳定",
+        "B": "乙的成绩波动比甲大",
+        "C": "甲的成绩分布更集中",
+        "D": "乙的成绩更有潜力突破高分"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "S1",
+        "C3"
+      ],
+      "diag": {
+        "D": "E5: 逻辑过度推导：方差仅反映稳定性，无法直接预测潜力"
+      },
+      "solution": "方差的比较。$S^2_{甲}=5<S^2_{乙}=12$，甲稳定 ✓；乙波动大 ✓；甲集中 ✓；方差无法推断潜力 ✗。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S11",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "扇形统计图中，某扇形的圆心角为 $72^\\circ$，则（ ）",
+      "options": {
+        "A": "该部分占总体的 $20\\%$",
+        "B": "该部分在条形图中高度最高",
+        "C": "若总数为 500，则该部分数量为 100",
+        "D": "扇形面积与圆心角成正比"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "S2",
+        "C2"
+      ],
+      "diag": {
+        "B": "E5: 跨图表推断逻辑错误（扇形占比大不代表条形最高，需看总量）"
+      },
+      "solution": "扇形图的计算。圆心角 72° 占 $\\dfrac{72}{360}=20\\%$ ✓；总数 500 时该部分 100 ✓；面积与圆心角成正比 ✓。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S12",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "从 $1,2,3$ 中随机抽两个数组成两位数，结论正确的有（ ）",
+      "options": {
+        "A": "所有可能结果共有 6 种",
+        "B": "组成奇数的概率是 $\\dfrac{2}{3}$",
+        "C": "组成偶数的概率是 $\\dfrac{1}{3}$",
+        "D": "组成大于 20 的数的概率是 $\\dfrac{2}{3}$"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "S3",
+        "C3"
+      ],
+      "diag": {},
+      "solution": "排列组合与概率。从 1,2,3 中抽两个组成两位数：共 6 种 ✓；奇数（1,3 结尾）概率 $\\dfrac{2}{3}$ ✓；偶数概率 $\\dfrac{1}{3}$ ✓；>20 的概率 $\\dfrac{2}{3}$ ✓。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S13",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "同时掷两枚质地均匀的骰子，点数之和的描述正确的有（ ）",
+      "options": {
+        "A": "点数之和为 7 的概率最大",
+        "B": "点数之和为 2 的概率是 $\\dfrac{1}{36}$",
+        "C": "点数之和为奇数的概率是 $\\dfrac{1}{2}$",
+        "D": "点数之和大于 10 的结果共有 3 种"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "S3",
+        "C3"
+      ],
+      "diag": {},
+      "solution": "两枚骰子的概率。点数和为 7 的情况最多（6 种）✓；和为 2 的概率 $\\dfrac{1}{36}$ ✓；和为奇数概率 $\\dfrac{1}{2}$ ✓；>10 的有 3 种 ✓。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S14",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "抽检次品率稳定在 $0.05$ 左右，关于这批产品说法正确的有（ ）",
+      "options": {
+        "A": "任取一件是次品的概率约为 $5\\%$",
+        "B": "这是通过频率估计概率的模型",
+        "C": "若生产 10000 件，约有 500 件次品",
+        "D": "抽检 100 件一定有 5 件次品"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "S4",
+        "C2"
+      ],
+      "diag": {},
+      "solution": "频率与概率。次品率 0.05，任取一件是次品概率约 5% ✓；频率估计概率 ✓；10000 件约 500 件次品 ✓；100 件不一定恰好 5 件 ✗。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S15",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "摸到红球和黄球的频率稳定在 $0.2$ 和 $0.5$，总数 10 个，则（ ）",
+      "options": {
+        "A": "红球约有 2 个",
+        "B": "白球约有 3 个",
+        "C": "摸到红或黄的概率约为 $0.7$",
+        "D": "这是随机现象，无法确定白球数"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "S4",
+        "C2",
+        "C5"
+      ],
+      "diag": {
+        "D": "E1: 怀疑统计学的科学性，未能理解随机现象中的确定性规律"
+      },
+      "solution": "统计规律的应用。红球频率 0.2，总数 10 个，红球约 2 个 ✓；白球约 3 个 ✓；红或黄概率 0.7 ✓；统计规律可预测总体 ✓。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S16",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "数据方差为 2，每个数扩大 3 倍，则（ ）",
+      "options": {
+        "A": "新方差为 18",
+        "B": "新标准差为 $3\\sqrt{2}$",
+        "C": "波动变大",
+        "D": "新方差为 6"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "S1",
+        "C3"
+      ],
+      "diag": {
+        "D": "E1: 误认方差也扩大 3 倍"
+      },
+      "solution": "方差性质。方差随倍数平方变化。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S17",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "频数分布直方图中，结论正确的有（ ）",
+      "options": {
+        "A": "长方形面积表示频数",
+        "B": "各组频率之和为 1",
+        "C": "横轴表示组别",
+        "D": "可以直观看出分布"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "S2",
+        "C1"
+      ],
+      "diag": {},
+      "solution": "直方图概念。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S18",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "袋中 3 红 2 白，随机摸一个，正确的有（ ）",
+      "options": {
+        "A": "摸到红球概率 0.6",
+        "B": "摸到白球概率 2/5",
+        "C": "摸到红球是随机事件",
+        "D": "摸到绿球是极小概率事件"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "S3",
+        "C2"
+      ],
+      "diag": {
+        "D": "E1: 属于不可能事件"
+      },
+      "solution": "概率计算与事件分类。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S19",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "随机掷两枚硬币，结论正确的有（ ）",
+      "options": {
+        "A": "全是正面的概率 1/4",
+        "B": "一正一反的概率 1/2",
+        "C": "全是反面的概率 0.25",
+        "D": "一正一反概率 1/4"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "S3",
+        "C3"
+      ],
+      "diag": {
+        "D": "E5: 漏掉 (正,反) 与 (反,正) 的区分"
+      },
+      "solution": "等可能事件概率。样本空间有 4 种情况。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S20",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "调查 1000 人抽取 100 人，关于样本说法正确的有（ ）",
+      "options": {
+        "A": "样本容量是 100",
+        "B": "样本是 100 人的数据",
+        "C": "具有代表性",
+        "D": "样本是 100 名学生"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "S4",
+        "C1"
+      ],
+      "diag": {
+        "D": "E1: 混淆个体与数据"
+      },
+      "solution": "抽样调查基本概念。",
+      "irt_b": -1.667,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S21",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "[10,20)3人，[20,30)5人，[30,40)2人，则（ ）",
+      "options": {
+        "A": "众数落在 [20,30)",
+        "B": "该组数据中位数在 [20,30)",
+        "C": "总人数为 10",
+        "D": "众数是 25"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "S1",
+        "C1"
+      ],
+      "diag": {
+        "D": "E1: 组中值不一定是众数"
+      },
+      "solution": "频数分布表分析。中位数为第 5, 6 位和。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S22",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "关于统计图的选择，正确的有（ ）",
+      "options": {
+        "A": "看趋势用折线图",
+        "B": "看占比用扇形图",
+        "C": "看具体数量用条形图",
+        "D": "看变化用扇形图"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "S2",
+        "C1"
+      ],
+      "diag": {
+        "D": "E1: 扇形图无法看趋势"
+      },
+      "solution": "统计图表应用。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S23",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "掷六面骰子，点数不大于 2 的概率性质有（ ）",
+      "options": {
+        "A": "概率为 1/3",
+        "B": "是随机事件",
+        "C": "发生可能性小于点数大于 2",
+        "D": "概率为 1/6"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "S3",
+        "C3"
+      ],
+      "diag": {
+        "D": "E3: 漏掉点数 2"
+      },
+      "solution": "概率大小比较。$1/3 < 2/3$。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S24",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "均值 80 标准差 5，每个人加 10 分后（ ）",
+      "options": {
+        "A": "新均值 90",
+        "B": "新标准差 5",
+        "C": "新方差 25",
+        "D": "新标准差 15"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "S4",
+        "C3"
+      ],
+      "diag": {
+        "D": "E1: 误认标准差随平移改变"
+      },
+      "solution": "统计量平移性质。均值随之变，波动不变。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S25",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "表示某森林各种树木占比，适合的图有（ ）",
+      "options": {
+        "A": "扇形图",
+        "B": "百分比条形图",
+        "C": "折线图",
+        "D": "直方图"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "S2",
+        "C1"
+      ],
+      "diag": {
+        "C": "E1: 折线图看趋势",
+        "D": "E1: 看分布"
+      },
+      "solution": "统计图选择。占比用扇形。",
+      "irt_b": -0.333,
+      "irt_a": 1.5
+    },
+    {
+      "id": "S26",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "关于极差，描述正确的有（ ）",
+      "options": {
+        "A": "是一组数据中最大值与最小值的差",
+        "B": "能反映数据波动的范围",
+        "C": "单位与原数据一致",
+        "D": "方差等于极差的平方"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 2.0,
+      "tags": [
+        "S1",
+        "C1"
+      ],
+      "diag": {
+        "D": "E1: 逻辑错误"
+      },
+      "solution": "极差定义。",
+      "irt_b": -1.667,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S27",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "关于概率的正确认识包括（ ）",
+      "options": {
+        "A": "小概率事件也可能发生",
+        "B": "大量试验下频率稳定在概率附近",
+        "C": "降水概率 90% 表示下雨可能性大",
+        "D": "中奖率千分之一表示买千张必中"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "S4",
+        "C3"
+      ],
+      "diag": {
+        "D": "E1: 误解独立试验概率"
+      },
+      "solution": "概率本质理解。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S28",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "54张扑克摸一张，正确的有（ ）",
+      "options": {
+        "A": "抽到大王概率 1/54",
+        "B": "抽到黑桃概率 13/54",
+        "C": "抽到 A 的概率 4/54",
+        "D": "抽到大王概率 1/52"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 4.0,
+      "tags": [
+        "S3",
+        "C2"
+      ],
+      "diag": {
+        "D": "E1: 忽略了大小王"
+      },
+      "solution": "古典概型计算。",
+      "irt_b": 1.0,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S29",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "大量重复试验中，频率与概率关系（ ）",
+      "options": {
+        "A": "频率逐渐稳定在概率附近",
+        "B": "可以用频率估计概率",
+        "C": "频率是试验结果，概率是理论值",
+        "D": "频率必等于概率"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 5.0,
+      "tags": [
+        "S4",
+        "C5"
+      ],
+      "diag": {
+        "D": "E1: 误认恒等"
+      },
+      "solution": "频率与概率关系。",
+      "irt_b": 2.333,
+      "irt_a": 1.2
+    },
+    {
+      "id": "S30",
+      "module_key": "M5_Statistics",
+      "module": "M5_Statistics",
+      "text": "关于样本容量，正确的有（ ）",
+      "options": {
+        "A": "是指样本中个体的数目",
+        "B": "是一个纯数值，不带单位",
+        "C": "容量越大通常估计越准",
+        "D": "是指抽取的样本个体本身"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "difficulty": 3.0,
+      "tags": [
+        "S4",
+        "C1"
+      ],
+      "diag": {
+        "D": "E1: 混淆概念与数据"
+      },
+      "solution": "样本容量定义。",
+      "irt_b": -0.333,
+      "irt_a": 1.2
+    }
+  ]
+}

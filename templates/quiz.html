@@ -112,6 +112,10 @@ function renderIn(el){
   if(window.renderMathInElement) renderMathInElement(el,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false},{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}],throwOnError:false});
 }
 
+function escHtml(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
 async function loadQ(idx){
   const r=await fetch(`/question/${idx}`);
   if(!r.ok)return;
@@ -119,10 +123,10 @@ async function loadQ(idx){
   currentIdx=idx; currentQid=q.id;
   const saved=responses[q.id]||q.saved||[];
   const optHtml=Object.entries(q.options).map(([k,v])=>
-    `<label id="lbl-${k}" class="${saved.includes(k)?'sel':''}"><input type="checkbox" value="${k}" ${saved.includes(k)?'checked':''} onchange="toggleOpt('${k}',this.checked,'${q.id}')"><span class="opt-l">${k}.</span><span class="opt-t">${v}</span></label>`
+    `<label id="lbl-${k}" class="${saved.includes(k)?'sel':''}"><input type="checkbox" value="${k}" ${saved.includes(k)?'checked':''} onchange="toggleOpt('${k}',this.checked,'${q.id}')"><span class="opt-l">${k}.</span><span class="opt-t">${escHtml(v)}</span></label>`
   ).join('');
   document.getElementById('quiz-area').innerHTML=
-    `<div class="card"><div class="qmeta"><span class="qid">${q.id}</span></div><div class="stem">${q.text}</div><div class="opts">${optHtml}</div></div>`;
+    `<div class="card"><div class="qmeta"><span class="qid">${q.id}</span></div><div class="stem">${escHtml(q.text)}</div><div class="opts">${optHtml}</div></div>`;
   renderIn(document.getElementById('quiz-area'));
   const pct=Math.round((idx+1)/TOTAL*100);
   document.getElementById('prog-fill').style.width=pct+'%';
@@ -159,10 +163,10 @@ async function openReview(){
   body.innerHTML=data.items.map(q=>{
     const saved=reviewOverrides[q.id]||q.saved||[];
     const opts=Object.entries(q.options).map(([k,v])=>
-      `<label id="rl-${q.id}-${k}" class="${saved.includes(k)?'sel':''}" style="margin-top:5px"><input type="checkbox" value="${k}" ${saved.includes(k)?'checked':''} onchange="toggleRev('${q.id}','${k}',this.checked)"><span class="opt-l">${k}.</span><span class="opt-t">${v}</span></label>`
+      `<label id="rl-${q.id}-${k}" class="${saved.includes(k)?'sel':''}" style="margin-top:5px"><input type="checkbox" value="${k}" ${saved.includes(k)?'checked':''} onchange="toggleRev('${q.id}','${k}',this.checked)"><span class="opt-l">${k}.</span><span class="opt-t">${escHtml(v)}</span></label>`
     ).join('');
     const dot=saved.length>0?`<span style="color:var(--c3);font-size:11px">● 已作答</span>`:`<span style="color:var(--danger);font-size:11px">○ 未作答</span>`;
-    return `<div class="rcard"><div class="rcard-meta"><span class="qid">${q.id}</span>${dot}</div><div class="stem">${q.text}</div><div class="opts">${opts}</div></div>`;
+    return `<div class="rcard"><div class="rcard-meta"><span class="qid">${q.id}</span>${dot}</div><div class="stem">${escHtml(q.text)}</div><div class="opts">${opts}</div></div>`;
   }).join('');
   renderIn(body);
   document.getElementById('review-panel').classList.add('open');

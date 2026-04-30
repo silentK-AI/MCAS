@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>MME 测评模式选择</title>
+  <style>
+    :root{--bg:#07101f;--card:#0f1a30e6;--line:#1f3050;--text:#dce9ff;--sub:#7a96c8;--c1:#00cfff;--c2:#ffba44;--c3:#63f9a0}
+    *,*::before,*::after{box-sizing:border-box;margin:0}
+    body{color:var(--text);font-family:"LXGW WenKai","PingFang SC",sans-serif;font-size:15px;line-height:1.7;background:radial-gradient(ellipse 1200px 500px at 0% -5%,#132a55 0%,transparent 55%),radial-gradient(ellipse 900px 400px at 105% 5%,#0d2840 0%,transparent 55%),var(--bg);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+    .wrap{max-width:980px;width:100%;display:grid;gap:24px}
+    .hero{text-align:center;margin-bottom:8px}
+    .hero h1{font-size:34px;margin-bottom:8px;color:#fff}
+    .hero p{color:var(--sub);font-size:16px}
+    .student-card{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:22px 24px;display:grid;gap:16px}
+    .student-title{font-size:18px;color:#fff}
+    .student-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    @media(max-width:720px){.student-form{grid-template-columns:1fr}}
+    .field{display:grid;gap:6px}.field label{font-size:13px;color:var(--sub)}
+    .field input{border:1px solid var(--line);background:#081426;color:var(--text);border-radius:12px;padding:11px 12px;font:inherit;outline:none}
+    .field input:focus{border-color:var(--c1);box-shadow:0 0 0 3px rgba(0,207,255,.12)}
+    .modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+    .mode-card{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:28px 24px;cursor:pointer;transition:all .3s;position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:420px}
+    .mode-card::before{content:'';position:absolute;top:-50%;right:-50%;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,#00cfff12 0%,transparent 70%);pointer-events:none}
+    .mode-card:hover{border-color:var(--c1);transform:translateY(-4px);box-shadow:0 12px 40px #00cfff22}
+    .badge-slot{height:26px;margin-bottom:10px;display:flex;align-items:center}
+    .mode-icon{font-size:48px;margin-bottom:12px}.mode-title{font-size:20px;font-weight:700;margin-bottom:8px;color:#fff}
+    .mode-desc{color:var(--sub);font-size:14px;line-height:1.8;margin-bottom:16px;min-height:76px}
+    .mode-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;padding-top:16px;border-top:1px solid var(--line)}
+    .stat{text-align:center}.stat-val{font-size:18px;font-weight:700;color:var(--c1)}.stat-lbl{font-size:12px;color:var(--sub);margin-top:4px}
+    .mode-btn{display:inline-block;width:100%;padding:12px 20px;border-radius:999px;border:none;font-weight:700;font-size:14px;cursor:pointer;transition:all .2s;text-align:center;text-decoration:none;margin-top:auto}
+    .btn-standard{background:linear-gradient(120deg,var(--c2),#ffcc66);color:#04111f}.btn-adaptive{background:linear-gradient(120deg,var(--c1),#4db8ff);color:#04111f}
+    .mode-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,207,255,.3)}
+    .badge{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:4px 12px;margin-bottom:12px;background:#1a4a2a;color:var(--c3)}.badge.new{background:#4a2a1a;color:var(--c2)}
+    .tip{font-size:12px;color:var(--sub)}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <h1>MME · 中学数学诊断测评</h1>
+    <p>先填写学生信息，再选择适合你的测评模式</p>
+  </div>
+
+  <section class="student-card">
+    <div class="student-title">学生信息</div>
+    <div class="student-form">
+      <div class="field"><label for="name">姓名</label><input id="name" placeholder="例如：张同学"></div>
+      <div class="field"><label for="grade">年级</label><input id="grade" placeholder="例如：初二"></div>
+      <div class="field"><label for="class_name">班级</label><input id="class_name" placeholder="例如：2班"></div>
+    </div>
+    <div class="tip">学生信息会随测评记录一起保存，便于后续回顾与对比。</div>
+  </section>
+
+  <div class="modes">
+    <div class="mode-card">
+      <div class="badge-slot"></div>
+      <div class="mode-icon">📋</div>
+      <div class="mode-title">标准模式</div>
+      <div class="mode-desc">完整评估，覆盖全部 75 道题目，深度诊断每个知识点，适合正式测评与全面画像。</div>
+      <div class="mode-stats">
+        <div class="stat"><div class="stat-val">75</div><div class="stat-lbl">题目数</div></div>
+        <div class="stat"><div class="stat-val">90-120</div><div class="stat-lbl">分钟</div></div>
+      </div>
+      <button class="mode-btn btn-standard" onclick="startMode('standard')">开始标准测评</button>
+    </div>
+
+    <div class="mode-card">
+      <div class="badge-slot"><div class="badge new">✨ 自适应</div></div>
+      <div class="mode-icon">🎯</div>
+      <div class="mode-title">自适应模式</div>
+      <div class="mode-desc">智能出题，根据你的作答情况动态调整难度与追问方向，当达到稳定估计时提前结束。</div>
+      <div class="mode-stats">
+        <div class="stat"><div class="stat-val">动态</div><div class="stat-lbl">题目数</div></div>
+        <div class="stat"><div class="stat-val">95%置信</div><div class="stat-lbl">停止条件</div></div>
+      </div>
+      <button class="mode-btn btn-adaptive" onclick="startMode('adaptive')">开始自适应测评</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function getStudent(){
+  return {
+    name: document.getElementById('name').value.trim(),
+    grade: document.getElementById('grade').value.trim(),
+    class_name: document.getElementById('class_name').value.trim(),
+  };
+}
+
+async function startMode(mode) {
+  const endpoint = mode === 'standard' ? '/start-quiz' : '/start-adaptive';
+  const res = await fetch(endpoint, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(getStudent())});
+  const data = await res.json();
+  if (data.redirect) window.location.href = data.redirect;
+}
+</script>
+</body></html>

@@ -7,45 +7,31 @@
     :root{--bg:#07101f;--card:#0f1a30e6;--line:#1f3050;--text:#dce9ff;--sub:#7a96c8;--c1:#00cfff;--c2:#ffba44;--c3:#63f9a0;--danger:#ff6b6b}
     *,*::before,*::after{box-sizing:border-box;margin:0}
     body{color:var(--text);font-family:"LXGW WenKai","PingFang SC",sans-serif;font-size:15px;line-height:1.7;background:radial-gradient(ellipse 1200px 500px at 0% -5%,#132a55 0%,transparent 55%),radial-gradient(ellipse 900px 400px at 105% 5%,#0d2840 0%,transparent 55%),var(--bg);min-height:100vh;padding:26px 18px 60px}
-    .wrap{max-width:860px;margin:0 auto;display:grid;gap:16px}
-    .topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
-    .logo{font-size:18px;font-weight:700;color:var(--c1)}
-    .back{font-size:13px;color:var(--sub);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 14px}
-    .back:hover{border-color:var(--c1);color:var(--c1)}
-    h2{font-size:22px;color:#fff;margin-bottom:4px}
-    .sub{color:var(--sub);font-size:14px;margin-bottom:2px}
+    .wrap{max-width:860px;margin:0 auto;display:grid;gap:16px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+    .logo{font-size:18px;font-weight:700;color:var(--c1)}.back{font-size:13px;color:var(--sub);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 14px}.back:hover{border-color:var(--c1);color:var(--c1)}
     .empty{color:var(--sub);font-size:15px;padding:40px 0;text-align:center}
     .hcard{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;transition:border-color .18s}
-    .hcard:hover{border-color:var(--c1)}
-    .hcard-left{display:grid;gap:6px}
-    .hcard-time{font-size:12px;color:var(--sub)}
-    .hcard-score{font-size:28px;font-weight:800;color:var(--c1)}
-    .hcard-denom{font-size:16px;color:var(--sub)}
-    .hcard-pct{font-size:14px;color:var(--c3);margin-left:6px}
-    .hcard-mods{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-    .mod-chip{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--sub)}
-    .mod-chip.good{border-color:#1a6a2a;color:var(--c3)}
-    .mod-chip.bad{border-color:#6a1a1a;color:var(--danger)}
-    .view-btn{display:inline-block;padding:9px 20px;border-radius:999px;background:linear-gradient(120deg,var(--c1),#4db8ff);color:#04111f;font-weight:700;text-decoration:none;font-size:13px;white-space:nowrap}
-    .new-btn{display:inline-block;padding:9px 20px;border-radius:999px;background:#1a2d4a;color:var(--text);font-weight:700;text-decoration:none;font-size:14px}
+    .hcard:hover{border-color:var(--c1)}.hcard-left{display:grid;gap:6px}.hcard-time{font-size:12px;color:var(--sub);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .mode-pill{font-size:10px;border-radius:999px;padding:2px 8px;border:1px solid var(--line)}.mode-pill.adaptive{color:var(--c1);border-color:#1f5070;background:#00cfff14}.mode-pill.standard{color:var(--c2);border-color:#6a4a1a;background:#ffba4414}
+    .student-pill{font-size:11px;border-radius:999px;padding:2px 9px;border:1px solid #23466a;color:#b5dfff;background:#00cfff10}
+    .hcard-score{font-size:28px;font-weight:800;color:var(--c1)}.hcard-denom{font-size:16px;color:var(--sub)}.hcard-pct{font-size:14px;color:var(--c3);margin-left:6px}
+    .hcard-mods{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.mod-chip{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--sub)}
+    .mod-chip.good{border-color:#1a6a2a;color:var(--c3)}.mod-chip.bad{border-color:#6a1a1a;color:var(--danger)}.view-btn{display:inline-block;padding:9px 20px;border-radius:999px;background:linear-gradient(120deg,var(--c1),#4db8ff);color:#04111f;font-weight:700;text-decoration:none;font-size:13px;white-space:nowrap}
   </style>
 </head>
 <body><div class="wrap">
-  <div class="topbar">
-    <div class="logo">MME · 历史记录</div>
-    <a class="back" href="/">新测评</a>
-  </div>
+  <div class="topbar"><div class="logo">MME · 历史记录</div><a class="back" href="/">新测评</a></div>
 
   {% if records %}
     {% for rec in records %}
     <div class="hcard">
       <div class="hcard-left">
-        <div class="hcard-time">{{ rec.time }} · 编号 {{ rec.id }}</div>
-        <div>
-          <span class="hcard-score">{{ rec.score_120 }}</span>
-          <span class="hcard-denom">/ 120</span>
-          <span class="hcard-pct">{{ rec.pct }}%</span>
+        <div class="hcard-time">{{ rec.time }} · 编号 {{ rec.id }}
+          <span class="mode-pill {{ rec.mode if rec.mode else 'standard' }}">{{ '自适应' if rec.mode=='adaptive' else '标准' }}</span>
+          {% if rec.student and rec.student.name %}<span class="student-pill">{{ rec.student.name }}{% if rec.student.grade %} · {{ rec.student.grade }}{% endif %}{% if rec.student.class_name %} · {{ rec.student.class_name }}{% endif %}</span>{% endif %}
+          {% if rec.n_questions %}<span>作答 {{ rec.n_questions }} 题</span>{% endif %}
         </div>
+        <div><span class="hcard-score">{{ rec.score_120 }}</span><span class="hcard-denom">/ 120</span><span class="hcard-pct">{{ rec.pct }}%</span></div>
         <div class="hcard-mods">
           {% for m in rec.module_summary %}
           <span class="mod-chip {{ 'good' if m.rate >= 70 else ('bad' if m.rate < 50 else '') }}">{{ m.label.split('·')[1]|trim }} {{ m.rate }}%</span>
